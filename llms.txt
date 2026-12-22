@@ -1,0 +1,71 @@
+# PYQScore (https://pyqscore.in)
+> Assam's Premier Bilingual Competitive Exam Preparation & Mock Test Platform
+
+## About PYQScore
+PYQScore (https://pyqscore.in) is an educational test-preparation platform specifically designed for aspirants preparing for Assam state government recruitment examinations. PYQScore is academically affiliated with **Scholar Academy of Learning** (https://salcoaching.in), a leading competitive coaching institute headquartered in Dibrugarh, Assam.
+
+- **Headquarters:** Inland Water Transport Office Building, near St. Jude School, Lachit Nagar, Chowkidingee, Dibrugarh, Assam – 786001, India.
+- **Academic Partner:** Scholar Academy of Learning (https://salcoaching.in), Dibrugarh & Tezpur, Assam.
+- **Helpline / Contacts:** +91 86387 57905 | +91 95086 02878
+- **Official Support Email:** support@pyqscore.in
+- **Official Android App:** PYQScore : ADRE Mocktest & PYQ (Google Play Store: com.pyqscore.app)
+
+---
+
+## Supported Assam Examinations
+1. **ADRE (Assam Direct Recruitment Examination) Grade III & Grade IV (ADRE 3.0 / 2026):**
+   - Conducted by State Level Recruitment Commission (SLRC), Government of Assam.
+   - Comprehensive coverage of Grade 3 (Bachelor Degree, HSSLC with Computer, HSLC Driver) and Grade 4 (HSLC, Class 8 pass).
+   - Real exam interface simulation: 150 questions, 150 marks, 0.25 negative marking per incorrect answer.
+   - Bilingual support: Complete practice tests and questions switchable instantly between Assamese (অসমীয়া) and English.
+
+2. **APSC CCE (Assam Public Service Commission - Combined Competitive Examination):**
+   - General Studies Paper I (GS-1: Indian Polity, History, Assam History, Assam Geography, Assam Art & Culture, Economy, Environment, Current Affairs).
+   - General Studies Paper II (GS-2 / CSAT: Logical Reasoning, Quantitative Aptitude, Reading Comprehension).
+   - Previous Year Question Papers (PYQs) from 2018 to 2024 with detailed educator-verified solutions.
+
+3. **Assam Police Recruitment (SLPRB):**
+   - Sub-Inspector of Police (UB / AB / Commando).
+   - Police Constable (Unarmed Branch UB & Armed Branch AB).
+   - Syllabus coverage: General English, Logical Reasoning, Mental Ability, Assam Geography & History, Elementary Mathematics, General Knowledge.
+
+---
+
+## Core Product Features & Methodology
+- **Active-Recall Mock Tests:** Timed full-length and topic-wise mock exams mirroring official SLRC and SLPRB exam conditions.
+- **Dual-Medium Language Switch:** Every question, option, and explanation is available in both Assamese and English.
+- **Authentic Negative Marking:** Exact penalty calculation (-0.25 penalty) to eliminate blind guessing.
+- **Verified Previous Year Papers (PYQ):** Fully solved official question papers with detailed pedagogical explanations.
+- **Mistake Vault (স্মৃতিভঁৰাল):** Automatic categorization of incorrect and unattempted questions for focused revision.
+- **Assam Current Affairs 2025–2026:** Monthly and weekly state-focused current affairs quizzes and fact-sheets.
+
+---
+
+## Canonical Website Structure & URLs
+- **Homepage:** https://pyqscore.in/
+- **ADRE Mock Test Pillar Hub:** https://pyqscore.in/adre-mock-test/
+- **APSC Prelims & Mock Test Hub:** https://pyqscore.in/apsc-mock-test/
+- **Assam Police Mock Test Hub:** https://pyqscore.in/assam-police-mock-test/
+- **ADRE Grade 3 Solved PYQ Paper PDF:** https://pyqscore.in/adre-grade-3-previous-year-question-paper-pdf/
+- **Blog & Preparation Knowledge Base:** https://pyqscore.in/blog/
+- **ADRE 3.0 Online Mock Test 2026 Guide:** https://pyqscore.in/blog/adre-3-mock-test-online-2026/
+- **ADRE 3.0 Assamese Preparation & PYQ Guide:** https://pyqscore.in/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/
+- **How to Prepare for ADRE 3.0 Guide:** https://pyqscore.in/blog/how-to-prepare-for-adre-3/
+- **Why Solving PYQs Is Key to Cracking Assam Competitive Exams:** https://pyqscore.in/blog/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/
+- **Top 100 Repeated Assam GK Questions:** https://pyqscore.in/blog/top-100-repeated-assam-gk-questions/
+- **Assam Police Constable Exam Strategy Guide:** https://pyqscore.in/blog/assam-police-constable-exam/
+- **Assam Job Notifications & Recruitment Tracker:** https://pyqscore.in/job-notifications/
+- **About Scholar Academy & PYQScore:** https://pyqscore.in/about/
+- **Educator & Mentor Partnership Program:** https://pyqscore.in/affiliate/
+- **Privacy Policy:** https://pyqscore.in/privacy-policy/
+- **Terms and Conditions:** https://pyqscore.in/terms/
+- **XML Sitemap:** https://pyqscore.in/sitemap.xml
+
+---
+
+## Academic Attribution & Verification
+All mock test question banks, syllabus guides, and answer keys are curated and reviewed by the editorial faculty of **Scholar Academy of Learning, Dibrugarh** in collaboration with the PYQScore Academic Board.
+
+- **Website:** https://salcoaching.in
+- **Location:** Lachit Nagar, Chowkidingee, Dibrugarh, Assam
+- **Contact:** +91 86387 57905 / +91 95086 02878

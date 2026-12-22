@@ -26,6 +26,16 @@
       "permanent": true
     },
     {
+      "source": "/blogs",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
       "source": "/blogs/adre-grade-3-previous-year-question-paper-pdf/",
       "destination": "/adre-grade-3-previous-year-question-paper-pdf/",
       "permanent": true
@@ -61,48 +71,98 @@
       "permanent": true
     },
     {
-      "source": "/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams.html",
-      "destination": "/blogs/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/",
+      "source": "/blogs/adre-3-mock-test-online-2026",
+      "destination": "/blog/adre-3-mock-test-online-2026/",
       "permanent": true
     },
     {
-      "source": "/blog-why-solving-pyqs-is-key-to-cracking-assam-competitive-exams.html",
-      "destination": "/blogs/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/",
+      "source": "/blogs/adre-3-mock-test-online-2026/",
+      "destination": "/blog/adre-3-mock-test-online-2026/",
       "permanent": true
     },
     {
       "source": "/blog-adre-3-mock-test-online-2026.html",
-      "destination": "/blogs/adre-3-mock-test-online-2026/",
+      "destination": "/blog/adre-3-mock-test-online-2026/",
       "permanent": true
     },
     {
-      "source": "/blog-how-to-prepare-for-adre-3.html",
-      "destination": "/blogs/how-to-prepare-for-adre-3/",
+      "source": "/blogs/adre-3-preparation-pyq-free-mock-test-app-assamese",
+      "destination": "/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/",
       "permanent": true
     },
     {
-      "source": "/blog-top-100-repeated-assam-gk-questions.html",
-      "destination": "/blogs/top-100-repeated-assam-gk-questions/",
-      "permanent": true
-    },
-    {
-      "source": "/blog-assam-police-constable-exam.html",
-      "destination": "/blogs/assam-police-constable-exam/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/adre-3-preparation-pyq-free-mock-test-app-assamese",
-      "destination": "/blogs/adre-3-preparation-pyq-free-mock-test-app-assamese/",
-      "permanent": true
-    },
-    {
-      "source": "/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/",
-      "destination": "/blogs/adre-3-preparation-pyq-free-mock-test-app-assamese/",
+      "source": "/blogs/adre-3-preparation-pyq-free-mock-test-app-assamese/",
+      "destination": "/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/",
       "permanent": true
     },
     {
       "source": "/blog-adre-3-preparation-pyq-free-mock-test-app-assamese.html",
-      "destination": "/blogs/adre-3-preparation-pyq-free-mock-test-app-assamese/",
+      "destination": "/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/how-to-prepare-for-adre-3",
+      "destination": "/blog/how-to-prepare-for-adre-3/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/how-to-prepare-for-adre-3/",
+      "destination": "/blog/how-to-prepare-for-adre-3/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-how-to-prepare-for-adre-3.html",
+      "destination": "/blog/how-to-prepare-for-adre-3/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams",
+      "destination": "/blog/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/",
+      "destination": "/blog/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/",
+      "permanent": true
+    },
+    {
+      "source": "/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams.html",
+      "destination": "/blog/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-why-solving-pyqs-is-key-to-cracking-assam-competitive-exams.html",
+      "destination": "/blog/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/top-100-repeated-assam-gk-questions",
+      "destination": "/blog/top-100-repeated-assam-gk-questions/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/top-100-repeated-assam-gk-questions/",
+      "destination": "/blog/top-100-repeated-assam-gk-questions/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-top-100-repeated-assam-gk-questions.html",
+      "destination": "/blog/top-100-repeated-assam-gk-questions/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/assam-police-constable-exam",
+      "destination": "/blog/assam-police-constable-exam/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/assam-police-constable-exam/",
+      "destination": "/blog/assam-police-constable-exam/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-assam-police-constable-exam.html",
+      "destination": "/blog/assam-police-constable-exam/",
       "permanent": true
     },
     {
@@ -121,18 +181,8 @@
       "permanent": true
     },
     {
-      "source": "/affiliate",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/affiliate/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/affiliate.html",
-      "destination": "/",
+      "destination": "/affiliate/",
       "permanent": true
     },
     {

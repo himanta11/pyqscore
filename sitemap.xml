@@ -1,55 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+                            http://www.google.com/schemas/sitemap-image/1.1
+                            http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
 
-  <!-- Homepage -->
+  <!-- Core Landing & Exam Pillar Hubs -->
   <url>
     <loc>https://pyqscore.in/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
-    <priority>1.0</priority>
+    <priority>1.00</priority>
     <image:image>
-      <image:loc>https://pyqscore.in/asset/hero%20img.png</image:loc>
-      <image:title>The All-in-One Mock Test and PYQ App for Assam Govt Exams</image:title>
+      <image:loc>https://pyqscore.in/asset/adre-mock-test-online-hero-banner.jpg</image:loc>
+      <image:title>PYQScore Assam Competitive Exam Mock Test Platform</image:title>
     </image:image>
   </url>
 
-  <!-- ADRE Mock Test Dedicated Pillar Landing Page -->
+  <!-- ADRE 3.0 Mock Test Pillar Hub (Canonical Pillar) -->
   <url>
     <loc>https://pyqscore.in/adre-mock-test/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://pyqscore.in/asset/adre-3-mock-test-2026-banner.jpg</image:loc>
-      <image:title>ADRE Mock Test Online Grade 3 and Grade 4 Practice</image:title>
+      <image:loc>https://pyqscore.in/asset/adre-mock-test-online-hero-banner.jpg</image:loc>
+      <image:title>ADRE Mock Test 2026 Online Practice Grade 3 and Grade 4</image:title>
     </image:image>
   </url>
 
-  <!-- Blog Listing Hub -->
+  <!-- APSC CCE Prelims Mock Test Hub -->
+  <url>
+    <loc>https://pyqscore.in/apsc-mock-test/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://pyqscore.in/asset/adre-mock-test-online-hero-banner.jpg</image:loc>
+      <image:title>APSC CCE Prelims GS Paper 1 and CSAT Mock Test 2026</image:title>
+    </image:image>
+  </url>
+
+  <!-- Assam Police Mock Test Hub -->
+  <url>
+    <loc>https://pyqscore.in/assam-police-mock-test/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+    <image:image>
+      <image:loc>https://pyqscore.in/asset/adre-mock-test-online-hero-banner.jpg</image:loc>
+      <image:title>Assam Police SI and Constable Mock Test 2026</image:title>
+    </image:image>
+  </url>
+
+  <!-- ADRE Grade 3 Solved PYQ Paper PDF -->
+  <url>
+    <loc>https://pyqscore.in/adre-grade-3-previous-year-question-paper-pdf/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+    <image:image>
+      <image:loc>https://pyqscore.in/asset/adre-mock-test-solved-previous-year-paper-banner.jpg</image:loc>
+      <image:title>ADRE Grade 3 Previous Year Question Paper with Answer Key PDF</image:title>
+    </image:image>
+  </url>
+
+  <!-- ADRE Grade 4 & Solved Previous Year Question Papers -->
+  <url>
+    <loc>https://pyqscore.in/adre-mock-test-previous-year-paper/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.86</priority>
+    <image:image>
+      <image:loc>https://pyqscore.in/asset/adre-mock-test-solved-previous-year-paper-banner.jpg</image:loc>
+      <image:title>ADRE Solved Previous Year Question Papers and Grade 4 Mock Tests</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog & Preparation Guides Hub -->
   <url>
     <loc>https://pyqscore.in/blog/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!-- Blog Article: ADRE 3.0 Mock Test Online 2026 -->
+  <!-- Blog: ADRE 3.0 Mock Test Online 2026 -->
   <url>
-    <loc>https://pyqscore.in/blogs/adre-3-mock-test-online-2026/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://pyqscore.in/blog/adre-3-mock-test-online-2026/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.85</priority>
     <image:image>
       <image:loc>https://pyqscore.in/asset/adre-3-mock-test-2026-banner.jpg</image:loc>
       <image:title>ADRE 3.0 Mock Test Online 2026 Grade 3 and Grade 4</image:title>
     </image:image>
   </url>
 
-  <!-- Blog Article: ADRE 3.0 Preparation PYQ Free Mock Test App Assamese -->
+  <!-- Blog: ADRE 3.0 Preparation PYQ Free Mock Test App Assamese -->
   <url>
-    <loc>https://pyqscore.in/blogs/adre-3-preparation-pyq-free-mock-test-app-assamese/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://pyqscore.in/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -58,22 +111,22 @@
     </image:image>
   </url>
 
-  <!-- Blog Article: How to Prepare for ADRE 3.0 -->
+  <!-- Blog: How to Prepare for ADRE 3.0 -->
   <url>
-    <loc>https://pyqscore.in/blogs/how-to-prepare-for-adre-3/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <loc>https://pyqscore.in/blog/how-to-prepare-for-adre-3/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.82</priority>
     <image:image>
       <image:loc>https://pyqscore.in/asset/adre-3-mock-test-2026-banner.jpg</image:loc>
       <image:title>How to Prepare for ADRE 3.0 Strategy Guide</image:title>
     </image:image>
   </url>
 
-  <!-- Blog Article: Why Solving PYQs Is Key to Cracking Assam Competitive Exams -->
+  <!-- Blog: Why Solving PYQs Is Key to Cracking Assam Competitive Exams -->
   <url>
-    <loc>https://pyqscore.in/blogs/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <loc>https://pyqscore.in/blog/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -82,82 +135,65 @@
     </image:image>
   </url>
 
-  <!-- Blog Article: Top 100 Repeated Assam GK Questions -->
+  <!-- Blog: Top 100 Repeated Assam GK Questions -->
   <url>
-    <loc>https://pyqscore.in/blogs/top-100-repeated-assam-gk-questions/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <loc>https://pyqscore.in/blog/top-100-repeated-assam-gk-questions/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.82</priority>
     <image:image>
       <image:loc>https://pyqscore.in/asset/top-100-repeated-assam-gk-banner.jpg</image:loc>
       <image:title>Top 100 Repeated Assam GK Questions Guide</image:title>
     </image:image>
   </url>
 
-  <!-- Blog Article: Assam Police Constable Exam Guide -->
+  <!-- Blog: Assam Police Constable Exam Guide -->
   <url>
-    <loc>https://pyqscore.in/blogs/assam-police-constable-exam/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <loc>https://pyqscore.in/blog/assam-police-constable-exam/</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.80</priority>
+    <priority>0.82</priority>
     <image:image>
       <image:loc>https://pyqscore.in/asset/assam-police-constable-exam-banner.jpg</image:loc>
       <image:title>Assam Police Constable Exam Preparation Guide SLPRB</image:title>
     </image:image>
   </url>
 
-  <!-- Assam Government Job Notifications & Alerts -->
+  <!-- Job Notifications -->
   <url>
     <loc>https://pyqscore.in/job-notifications/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>daily</changefreq>
-    <priority>0.85</priority>
+    <priority>0.80</priority>
   </url>
 
-  <!-- About PYQScore & Scholar Academy -->
+  <!-- About Us -->
   <url>
     <loc>https://pyqscore.in/about/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
 
-
-  <!-- Blog Article: ADRE Mock Test & Solved Previous Year Question Paper Online -->
+  <!-- Educator & Partner Program -->
   <url>
-    <loc>https://pyqscore.in/adre-mock-test-previous-year-paper/</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://pyqscore.in/asset/adre-mock-test-solved-previous-year-paper-banner.jpg</image:loc>
-      <image:title>ADRE 3.0 Online Mock Tests and Solved Previous Year Papers</image:title>
-    </image:image>
+    <loc>https://pyqscore.in/affiliate/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
   </url>
 
-  <!-- Blog Article: ADRE Grade 3 Previous Year Question Paper with Answer Key (PDF & Online Mock) -->
-  <url>
-    <loc>https://pyqscore.in/adre-grade-3-previous-year-question-paper-pdf/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <image:image>
-      <image:loc>https://pyqscore.in/asset/adre-mock-test-solved-previous-year-paper-banner.jpg</image:loc>
-      <image:title>ADRE Grade 3 Previous Year Question Paper with Answer Key PDF and Online Mock</image:title>
-    </image:image>
-  </url>
-
-  <!-- Legal & Terms -->
+  <!-- Terms and Privacy -->
   <url>
     <loc>https://pyqscore.in/terms/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.50</priority>
   </url>
   <url>
     <loc>https://pyqscore.in/privacy-policy/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.50</priority>
   </url>
 </urlset>
