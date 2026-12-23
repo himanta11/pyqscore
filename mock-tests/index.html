@@ -348,7 +348,7 @@
     <div id="lobby-view" class="space-y-8">
 
       <!-- ADRE 3.0 Weekly Mock Hero Section (Shown for Weekly Mock mode) -->
-      <section id="weekly-hero-section" class="hidden relative card-beige rounded-3xl p-6 sm:p-10 lg:p-12 border border-beige-border overflow-hidden shadow-warm-md">
+      <section id="weekly-hero-section" class="hidden relative card-beige rounded-3xl p-5 sm:p-10 lg:p-12 border border-beige-border overflow-hidden shadow-warm-md">
         <!-- Subtle Ambient Glow -->
         <div class="absolute -top-24 -left-24 w-80 h-80 bg-brand-red/5 rounded-full blur-3xl pointer-events-none"></div>
         <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
@@ -356,13 +356,9 @@
         <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           <!-- Left Copy (7 cols) -->
           <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-redLight border border-brand-red/20 text-brand-red text-xs font-extrabold uppercase tracking-wider">
-              <span class="w-2 h-2 rounded-full bg-brand-red animate-pulse"></span>
-              <span>ADRE 3.0 Live Simulation • Grade III &amp; IV</span>
-            </div>
-
-            <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-black text-brand-dark tracking-tight leading-[1.16]">
-              ADRE 3.0 Weekly Mock Test Online <span class="text-brand-red">(Assamese &amp; English)</span>
+            <h1 class="text-[16px] min-[360px]:text-[18px] min-[390px]:text-[20px] sm:text-3xl md:text-4xl lg:text-[38px] xl:text-[42px] font-black text-brand-dark tracking-tight leading-[1.22] sm:leading-[1.15]">
+              <span class="block whitespace-nowrap">ADRE 3.0 Weekly Mock Test</span>
+              <span class="block text-brand-red whitespace-nowrap">Online (Assamese &amp; English)</span>
             </h1>
 
             <p class="text-sm sm:text-base md:text-lg text-brand-slate leading-relaxed max-w-2xl mx-auto lg:mx-0">
@@ -389,18 +385,12 @@
               </div>
             </div>
 
-            <!-- Action CTAs -->
+            <!-- Action CTA -->
             <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3">
               <button type="button" onclick="startWeeklyMockFromHero()" class="px-7 py-3.5 rounded-2xl bg-brand-red hover:bg-brand-redHover text-white font-extrabold text-sm shadow-brand-glow transition-all hover:scale-[1.02] active:scale-95 flex items-center gap-2">
                 <span>Start ADRE 3.0 Weekly Mock</span>
                 <span>→</span>
               </button>
-              <button type="button" onclick="toggleGlobalLang()" class="px-4 py-3.5 rounded-2xl bg-white hover:bg-beige-50 text-brand-dark border border-beige-border hover:border-brand-red font-bold text-xs sm:text-sm transition-all">
-                <span id="weekly-lang-label">Language: EN / অসমীয়া</span>
-              </button>
-              <a href="../mock-tests/?grade=GRADE_3" class="px-4 py-3.5 rounded-2xl bg-beige-100 hover:bg-beige-200 text-stone-700 font-bold text-xs sm:text-sm transition-all">
-                Grade III Mocks
-              </a>
             </div>
           </div>
 
@@ -1023,9 +1013,7 @@
       currentLang = currentLang === 'en' ? 'as' : 'en';
       const labelText = currentLang === 'as' ? 'Language: অসমীয়া (Active)' : 'Language: English (Active)';
       const lbl1 = document.getElementById('lobby-lang-label');
-      const lbl2 = document.getElementById('weekly-lang-label');
       if (lbl1) lbl1.textContent = labelText;
-      if (lbl2) lbl2.textContent = labelText;
       renderLobby();
     }
 
