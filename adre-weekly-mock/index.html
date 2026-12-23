@@ -622,7 +622,7 @@
         <div id="res-rank-submit-box" class="p-4 sm:p-5 rounded-2xl bg-beige-50 border border-beige-border flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div class="space-y-1">
             <h3 class="text-sm font-extrabold text-brand-dark">Publish Your Score to All-Assam Leaderboard</h3>
-            <p class="text-xs text-stone-600" id="res-rank-submit-status">Enter your name to save your score out of 150 marks and view your rank.</p>
+            <p class="text-xs text-stone-600" id="res-rank-submit-status">Enter your name to save your score and view your All-Assam rank.</p>
           </div>
           <form id="res-rank-form" onsubmit="handlePublishRank(event)" class="flex flex-wrap items-center gap-2 shrink-0">
             <input type="text" id="res-aspirant-name" required minlength="2" maxlength="80" placeholder="Your Full Name" class="bg-white border border-beige-border rounded-xl px-3.5 py-2 text-xs text-brand-dark focus:outline-none focus:border-brand-red">
@@ -1174,12 +1174,12 @@
           if (leaderboardCtrl) leaderboardCtrl.reload();
         }).catch(() => {
           if (rankForm) rankForm.classList.remove('hidden');
-          if (rankStatus) rankStatus.textContent = 'Enter your name to save your score out of 150 marks and view your rank.';
+          if (rankStatus) rankStatus.textContent = 'Enter your name to save your score and view your All-Assam rank.';
         });
       } else {
         if (rankForm) rankForm.classList.remove('hidden');
         if (submitBtn) submitBtn.disabled = false;
-        if (rankStatus) rankStatus.textContent = 'Enter your name to save your score out of 150 marks and view your rank.';
+        if (rankStatus) rankStatus.textContent = 'Enter your name to save your score and view your All-Assam rank.';
       }
 
       renderResultsSolutions();

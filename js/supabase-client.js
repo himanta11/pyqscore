@@ -496,16 +496,8 @@
       .replace(/"/g, '&quot;');
   }
 
-  function initialsOf(name) {
-    const parts = String(name || 'AS').trim().split(/\s+/);
-    if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
-    return String(parts[0] || 'AS').slice(0, 2).toUpperCase();
-  }
-
-  function formatScoreOutOf150(score, maxScore) {
-    const s = Number(score || 0);
-    const m = Number(maxScore || 150);
-    return `${s.toFixed(2)} / ${Number.isInteger(m) ? m : m.toFixed(0)}`;
+  function formatScore(score) {
+    return Number(score || 0).toFixed(2);
   }
 
   function mountLeaderboardWidget({ containerId, getCurrentUserId }) {
@@ -514,40 +506,46 @@
 
     const state = {
       items: [],
+      topThree: [],
       totalCount: 0,
-      search: '',
+      activeTab: 'all',
       loading: false,
-      myRank: null,
-      searchTimer: null
+      myRank: null
     };
 
     rootEl.innerHTML = `
       <section class="card-beige rounded-3xl p-6 sm:p-10 border border-beige-border space-y-6">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div class="space-y-1">
-            <h2 class="text-2xl sm:text-3xl font-black text-brand-dark tracking-tight">
-              All-Assam Rank Leaderboard
-            </h2>
-            <p class="text-xs sm:text-sm text-stone-600">
-              Live ADRE 3.0 Weekly Mock rankings (score out of 150 marks).
-            </p>
-          </div>
-          <div class="flex flex-row flex-nowrap items-center gap-2 w-full md:w-auto shrink-0">
-            <span data-lb-count class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-beige-100 border border-beige-border text-[11px] sm:text-xs font-mono font-bold text-stone-700 whitespace-nowrap shrink-0">Loading...</span>
-            <input type="text" data-lb-search placeholder="Search aspirant..." class="flex-1 min-w-0 sm:w-52 bg-beige-50 border border-beige-border rounded-xl px-3 py-2 text-xs text-brand-dark focus:outline-none focus:border-brand-red">
+        <div class="space-y-1">
+          <h2 class="text-2xl sm:text-3xl font-black text-brand-dark tracking-tight">
+            All-Assam Rank Leaderboard
+          </h2>
+          <p class="text-xs sm:text-sm text-stone-600">
+            Live ADRE 3.0 Weekly Mock rankings across Assam.
+          </p>
+        </div>
+
+        <div class="flex flex-row flex-nowrap items-center justify-between gap-2 w-full">
+          <span data-lb-count class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-beige-100 border border-beige-border text-[11px] sm:text-xs font-mono font-bold text-stone-700 whitespace-nowrap shrink-0">Loading...</span>
+          <div class="inline-flex flex-nowrap items-center gap-1 p-1 rounded-xl bg-beige-100 border border-beige-border shrink-0">
+            <button type="button" data-lb-tab="all" class="px-2.5 sm:px-4 py-1.5 rounded-lg text-[11px] sm:text-xs font-extrabold whitespace-nowrap transition-all bg-brand-dark text-white shadow-warm-sm">
+              All Rankings
+            </button>
+            <button type="button" data-lb-tab="top3" class="px-2.5 sm:px-4 py-1.5 rounded-lg text-[11px] sm:text-xs font-extrabold whitespace-nowrap transition-all text-stone-600 hover:text-brand-dark">
+              Top 3
+            </button>
           </div>
         </div>
 
         <div data-lb-myrank class="hidden p-4 rounded-2xl bg-brand-redLight border border-brand-red/30 flex flex-wrap items-center justify-between gap-3"></div>
-        <div data-lb-podium class="grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
+        <div data-lb-podium class="hidden grid grid-cols-1 sm:grid-cols-3 gap-4"></div>
 
-        <div class="overflow-x-auto rounded-2xl border border-stone-200">
+        <div data-lb-table-wrap class="overflow-x-auto rounded-2xl border border-stone-200">
           <table class="w-full text-left text-xs sm:text-sm bg-white border-collapse">
             <thead>
               <tr class="bg-stone-900 text-white font-bold">
                 <th class="p-3 sm:p-3.5 w-24">Rank</th>
                 <th class="p-3 sm:p-3.5">Aspirant Name</th>
-                <th class="p-3 sm:p-3.5 text-right">Score (Out of 150)</th>
+                <th class="p-3 sm:p-3.5 text-right">Score</th>
               </tr>
             </thead>
             <tbody data-lb-tbody class="divide-y divide-stone-100 text-stone-800">
@@ -564,17 +562,28 @@
       </section>
     `;
 
-    const searchInput = rootEl.querySelector('[data-lb-search]');
     const countBadge = rootEl.querySelector('[data-lb-count]');
     const myRankBox = rootEl.querySelector('[data-lb-myrank]');
     const podiumBox = rootEl.querySelector('[data-lb-podium]');
+    const tableWrap = rootEl.querySelector('[data-lb-table-wrap]');
     const tbody = rootEl.querySelector('[data-lb-tbody]');
     const moreWrap = rootEl.querySelector('[data-lb-more-wrap]');
     const moreBtn = rootEl.querySelector('[data-lb-more]');
+    const tabBtns = Array.from(rootEl.querySelectorAll('[data-lb-tab]'));
+
+    function syncTabButtons() {
+      tabBtns.forEach(btn => {
+        const isActive = btn.getAttribute('data-lb-tab') === state.activeTab;
+        btn.className = isActive
+          ? 'px-2.5 sm:px-4 py-1.5 rounded-lg text-[11px] sm:text-xs font-extrabold whitespace-nowrap transition-all bg-brand-dark text-white shadow-warm-sm'
+          : 'px-2.5 sm:px-4 py-1.5 rounded-lg text-[11px] sm:text-xs font-extrabold whitespace-nowrap transition-all text-stone-600 hover:text-brand-dark';
+      });
+    }
 
     function render() {
       const uid = typeof getCurrentUserId === 'function' ? getCurrentUserId() : null;
       countBadge.textContent = `${state.totalCount} Ranked Aspirants`;
+      syncTabButtons();
 
       if (state.myRank) {
         myRankBox.classList.remove('hidden');
@@ -583,43 +592,47 @@
             <span class="px-3 py-1 rounded-xl bg-brand-red text-white font-mono font-black text-sm">#${escHtml(state.myRank.rank)}</span>
             <div class="text-xs font-extrabold text-brand-dark">Your Rank: ${escHtml(state.myRank.username || 'Aspirant')}</div>
           </div>
-          <div class="text-base font-black text-brand-red font-mono">${formatScoreOutOf150(state.myRank.score, state.myRank.max_score)}</div>
+          <div class="text-base font-black text-brand-red font-mono">${formatScore(state.myRank.score)}</div>
         `;
       } else {
         myRankBox.classList.add('hidden');
       }
 
-      if (!state.search && state.items.length >= 3) {
+      if (state.activeTab === 'top3') {
+        const topList = state.topThree.length ? state.topThree : state.items.slice(0, 3);
         const medals = [
-          { idx: 0, label: 'Rank #1', badge: '🥇', cardCls: 'bg-amber-50/70 border-amber-300', avatarCls: 'bg-amber-500 text-white' },
-          { idx: 1, label: 'Rank #2', badge: '🥈', cardCls: 'bg-stone-50 border-stone-300', avatarCls: 'bg-stone-700 text-white' },
-          { idx: 2, label: 'Rank #3', badge: '🥉', cardCls: 'bg-orange-50/50 border-orange-200', avatarCls: 'bg-orange-600 text-white' }
+          { idx: 0, label: 'Rank #1', badge: '🥇', cardCls: 'bg-amber-50/70 border-amber-300' },
+          { idx: 1, label: 'Rank #2', badge: '🥈', cardCls: 'bg-stone-50 border-stone-300' },
+          { idx: 2, label: 'Rank #3', badge: '🥉', cardCls: 'bg-orange-50/50 border-orange-200' }
         ];
+        tableWrap.classList.add('hidden');
+        moreWrap.classList.add('hidden');
         podiumBox.classList.remove('hidden');
-        podiumBox.innerHTML = medals.map(m => {
-          const r = state.items[m.idx];
-          return `
-            <div class="p-4 rounded-2xl border ${m.cardCls} flex items-center gap-3.5 shadow-warm-sm">
-              <div class="w-11 h-11 rounded-2xl ${m.avatarCls} flex items-center justify-center font-black text-sm shrink-0">
-                ${escHtml(initialsOf(r.username))}
+        if (topList.length) {
+          podiumBox.innerHTML = medals.slice(0, topList.length).map(m => {
+            const r = topList[m.idx];
+            return `
+              <div class="p-4 sm:p-5 rounded-2xl border ${m.cardCls} flex items-center justify-between gap-3 shadow-warm-sm">
+                <div class="min-w-0 flex-1 space-y-1">
+                  <div class="text-[11px] font-bold text-stone-500 flex items-center gap-1">${m.badge} ${m.label}</div>
+                  <div class="text-sm sm:text-base font-black text-brand-dark truncate">${escHtml(r.username || 'Aspirant')}</div>
+                </div>
+                <div class="text-sm sm:text-base font-mono font-black text-brand-red shrink-0">${formatScore(r.score)}</div>
               </div>
-              <div class="min-w-0 flex-1">
-                <div class="text-[11px] font-bold text-stone-500 flex items-center gap-1">${m.badge} ${m.label}</div>
-                <div class="text-sm font-black text-brand-dark truncate">${escHtml(r.username || 'Aspirant')}</div>
-                <div class="text-xs font-mono font-bold text-brand-red mt-0.5">${formatScoreOutOf150(r.score, r.max_score)}</div>
-              </div>
-            </div>
-          `;
-        }).join('');
-      } else {
-        podiumBox.classList.add('hidden');
-        podiumBox.innerHTML = '';
+            `;
+          }).join('');
+        } else {
+          podiumBox.innerHTML = `<div class="sm:col-span-3 p-6 rounded-2xl border border-stone-200 bg-white text-center text-xs text-stone-500">Top 3 rankings are loading or not available yet.</div>`;
+        }
+        return;
       }
 
+      podiumBox.classList.add('hidden');
+      podiumBox.innerHTML = '';
+      tableWrap.classList.remove('hidden');
+
       if (!state.items.length) {
-        const emptyMsg = state.search
-          ? 'No aspirants matched your search.'
-          : 'No scores submitted for this week’s mock yet. Attempt the ADRE 3.0 Weekly Mock above to enter the All-Assam Rank list!';
+        const emptyMsg = 'No scores submitted for this week’s mock yet. Attempt the ADRE 3.0 Weekly Mock above to enter the All-Assam Rank list!';
         tbody.innerHTML = `<tr><td colspan="3" class="p-6 text-center text-xs text-stone-500">${emptyMsg}</td></tr>`;
       } else {
         tbody.innerHTML = state.items.map(r => {
@@ -630,12 +643,9 @@
             <tr class="${rowCls} transition-colors">
               <td class="p-3 sm:p-3.5 font-mono font-extrabold text-brand-dark">${medal}${escHtml(r.rank)}</td>
               <td class="p-3 sm:p-3.5">
-                <div class="flex items-center gap-2.5">
-                  <span class="w-7 h-7 rounded-lg bg-beige-200 border border-beige-border flex items-center justify-center text-[10px] font-bold text-brand-dark shrink-0">${escHtml(initialsOf(r.username))}</span>
-                  <span class="font-semibold text-stone-900 truncate max-w-[180px] sm:max-w-xs">${escHtml(r.username || 'Aspirant')}${isMe ? ' <span class="text-[10px] px-1.5 py-0.5 rounded bg-brand-red text-white ml-1">YOU</span>' : ''}</span>
-                </div>
+                <span class="font-semibold text-stone-900 truncate block max-w-[180px] sm:max-w-xs">${escHtml(r.username || 'Aspirant')}${isMe ? ' <span class="text-[10px] px-1.5 py-0.5 rounded bg-brand-red text-white ml-1">YOU</span>' : ''}</span>
               </td>
-              <td class="p-3 sm:p-3.5 text-right font-mono font-extrabold text-brand-dark">${formatScoreOutOf150(r.score, r.max_score)}</td>
+              <td class="p-3 sm:p-3.5 text-right font-mono font-extrabold text-brand-dark">${formatScore(r.score)}</td>
             </tr>
           `;
         }).join('');
@@ -651,10 +661,13 @@
         const offset = reset ? 0 : state.items.length;
         const uid = typeof getCurrentUserId === 'function' ? getCurrentUserId() : null;
         const [{ items, count }, myRank] = await Promise.all([
-          fetchLeaderboard({ search: state.search, offset, limit: 25 }),
+          fetchLeaderboard({ offset, limit: 25 }),
           reset && uid ? fetchUserLeaderboardRank(uid) : Promise.resolve(state.myRank)
         ]);
         state.items = reset ? items : state.items.concat(items);
+        if (reset) {
+          state.topThree = items.slice(0, 3);
+        }
         state.totalCount = count;
         if (reset) state.myRank = myRank;
         render();
@@ -665,12 +678,13 @@
       }
     }
 
-    searchInput.addEventListener('input', () => {
-      if (state.searchTimer) clearTimeout(state.searchTimer);
-      state.searchTimer = setTimeout(() => {
-        state.search = searchInput.value || '';
-        load(true);
-      }, 300);
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const nextTab = btn.getAttribute('data-lb-tab');
+        if (!nextTab || nextTab === state.activeTab) return;
+        state.activeTab = nextTab;
+        render();
+      });
     });
 
     moreBtn.addEventListener('click', () => load(false));
