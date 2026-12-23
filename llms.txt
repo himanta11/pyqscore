@@ -7,7 +7,7 @@ PYQScore (https://pyqscore.in) is an educational test-preparation platform speci
 - **Headquarters:** Inland Water Transport Office Building, near St. Jude School, Lachit Nagar, Chowkidingee, Dibrugarh, Assam – 786001, India.
 - **Academic Partner:** Scholar Academy of Learning (https://salcoaching.in), Dibrugarh & Tezpur, Assam.
 - **Helpline / Contacts:** +91 86387 57905 | +91 95086 02878
-- **Official Support Email:** support@pyqscore.in
+- **Official Support Email:** pyqscoreapp@gmail.com
 - **Official Android App:** PYQScore : ADRE Mocktest & PYQ (Google Play Store: com.pyqscore.app)
 
 ---
@@ -44,8 +44,8 @@ PYQScore (https://pyqscore.in) is an educational test-preparation platform speci
 ## Canonical Website Structure & URLs
 - **Homepage:** https://pyqscore.in/
 - **ADRE 3.0 Weekly Mock Test Online:** https://pyqscore.in/adre-weekly-mock/
-- **Live Web Mock Tests (ADRE Grade III, IV & Topic Tests):** https://pyqscore.in/mock-tests/
-- **Live ADRE Grade III Mock Tests:** https://pyqscore.in/mock-tests/?grade=GRADE_3
+- **Live ADRE Grade III Mock Tests:** https://pyqscore.in/adre-grade-3-mock-tests/
+- **Live Web Mock Tests (ADRE Grade IV & Topic Tests):** https://pyqscore.in/mock-tests/
 - **Live Scrollable Solved PYQs Archive:** https://pyqscore.in/pyqs/
 - **ADRE Mock Test Pillar Hub:** https://pyqscore.in/adre-mock-test/
 - **APSC Prelims & Mock Test Hub:** https://pyqscore.in/apsc-mock-test/
