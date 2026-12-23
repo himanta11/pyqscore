@@ -488,12 +488,18 @@
     <div id="runner-view" class="hidden space-y-6">
 
       <!-- Sticky Runner Top Bar -->
-      <div class="card-beige rounded-2xl p-4 sm:p-5 border-2 border-brand-red/20 flex flex-wrap items-center justify-between gap-4 sticky top-[84px] z-30 bg-white/95 backdrop-blur-md shadow-warm-md">
-        <div class="min-w-0">
-          <h2 class="text-sm sm:text-lg font-black text-brand-dark truncate" id="runner-title">ADRE 3.0 Weekly Mocktest</h2>
+      <div class="card-beige rounded-2xl p-3.5 sm:p-5 border-2 border-brand-red/20 flex flex-col gap-3 sticky top-[84px] z-30 bg-white/95 backdrop-blur-md shadow-warm-md">
+        <div class="grid grid-cols-[36px_1fr_36px] items-center gap-2 w-full">
+          <button type="button" onclick="confirmBackExit()" aria-label="Back to Weekly Mock" class="relative z-10 w-9 h-9 rounded-xl bg-stone-100 hover:bg-stone-200 active:scale-95 text-stone-700 hover:text-brand-red flex items-center justify-center transition-all cursor-pointer">
+            <svg class="w-4 h-4 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>
+            </svg>
+          </button>
+          <h2 class="text-sm sm:text-lg font-black text-brand-dark text-center truncate" id="runner-title">ADRE 3.0 Weekly Mocktest</h2>
+          <span class="w-9 h-9" aria-hidden="true"></span>
         </div>
 
-        <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+        <div class="flex items-center justify-center gap-2.5 sm:gap-3 w-full">
           <div class="px-3 py-1.5 rounded-xl bg-stone-900 text-white font-mono text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow-sm">
             <span>⏱</span>
             <span id="runner-timer">00:00</span>
@@ -521,15 +527,19 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <div class="lg:col-span-8 space-y-4">
           <div class="card-beige rounded-3xl p-5 sm:p-8 border border-beige-border space-y-6">
-            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-stone-100 text-xs">
-              <span class="font-mono font-bold text-brand-red" id="runner-q-counter">Question 1 of 150</span>
-              <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                <span class="px-2 py-0.5 rounded bg-stone-100 text-stone-700 font-semibold" id="runner-q-topic">General</span>
-                <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-mono font-bold border border-emerald-200">+1.00</span>
-                <span class="px-2 py-0.5 rounded bg-brand-redLight text-brand-red font-mono font-bold border border-brand-red/30">-0.25</span>
-                <button type="button" onclick="toggleMarkReview()" id="mark-review-btn" class="px-2.5 py-0.5 rounded-full border border-purple-200 bg-purple-50 hover:bg-purple-100 text-[11px] font-bold text-purple-700 transition-colors">
-                  Mark
+            <div class="pb-3 border-b border-stone-100 space-y-2.5 text-xs">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono font-bold text-brand-red" id="runner-q-counter">Question 1 of 150</span>
+                <button type="button" onclick="toggleMarkReview()" id="mark-review-btn" class="px-3 py-1 rounded-full border border-purple-200 bg-purple-50 hover:bg-purple-100 text-[11px] font-bold text-purple-700 whitespace-nowrap shrink-0 transition-colors">
+                  Mark for Review
                 </button>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-0.5 rounded bg-stone-100 text-stone-700 font-semibold truncate" id="runner-q-topic">General</span>
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <span class="px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-mono font-bold border border-emerald-200">+1</span>
+                  <span class="px-2 py-0.5 rounded bg-brand-redLight text-brand-red font-mono font-bold border border-brand-red/30">-0.25</span>
+                </div>
               </div>
             </div>
 
@@ -695,6 +705,22 @@
           <p class="text-xs font-bold text-brand-red pt-1" id="auth-user-tier"></p>
         </div>
         <button type="button" onclick="handleLogout()" class="w-full py-2.5 rounded-xl border border-stone-300 hover:bg-stone-100 text-xs font-bold text-stone-800">Sign Out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Runner Confirmation Modal (Exit / Submit) -->
+  <div id="runner-confirm-modal" onclick="if(event.target===this) closeRunnerConfirm()" class="hidden fixed inset-0 z-[80] bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-beige-border space-y-4">
+      <h3 class="text-lg font-extrabold text-brand-dark" id="runner-confirm-title">Exit Weekly Mock?</h3>
+      <p class="text-xs sm:text-sm text-stone-600 leading-relaxed" id="runner-confirm-msg">Your current answers will not be submitted.</p>
+      <div class="grid grid-cols-2 gap-2.5 pt-1">
+        <button type="button" onclick="closeRunnerConfirm()" class="py-2.5 rounded-xl border border-stone-300 bg-white hover:bg-stone-100 text-xs font-bold text-stone-700 transition-colors">
+          Cancel
+        </button>
+        <button type="button" id="runner-confirm-ok" class="py-2.5 rounded-xl bg-brand-red hover:bg-brand-redHover text-white text-xs font-extrabold transition-colors">
+          Confirm
+        </button>
       </div>
     </div>
   </div>
@@ -1003,10 +1029,10 @@
       document.getElementById('runner-next-btn').disabled = currentQIdx >= activeQuestions.length - 1;
       const isMarked = Boolean(markedForReview[currentQIdx]);
       const markBtn = document.getElementById('mark-review-btn');
-      markBtn.textContent = isMarked ? '★ Marked' : 'Mark';
+      markBtn.textContent = isMarked ? '★ Marked for Review' : 'Mark for Review';
       markBtn.className = isMarked
-        ? 'px-2.5 py-0.5 rounded-full border border-purple-500 bg-purple-600 text-[11px] font-bold text-white transition-colors'
-        : 'px-2.5 py-0.5 rounded-full border border-purple-200 bg-purple-50 hover:bg-purple-100 text-[11px] font-bold text-purple-700 transition-colors';
+        ? 'px-3 py-1 rounded-full border border-purple-500 bg-purple-600 text-[11px] font-bold text-white whitespace-nowrap shrink-0 transition-colors'
+        : 'px-3 py-1 rounded-full border border-purple-200 bg-purple-50 hover:bg-purple-100 text-[11px] font-bold text-purple-700 whitespace-nowrap shrink-0 transition-colors';
     }
 
     function selectRunnerOption(optIdx) {
@@ -1069,9 +1095,46 @@
       }).join('');
     }
 
+    let pendingConfirmAction = null;
+
+    function openRunnerConfirm({ title, message, okLabel, okClass, onConfirm }) {
+      document.getElementById('runner-confirm-title').textContent = title;
+      document.getElementById('runner-confirm-msg').textContent = message;
+      const okBtn = document.getElementById('runner-confirm-ok');
+      okBtn.textContent = okLabel || 'Confirm';
+      okBtn.className = okClass || 'py-2.5 rounded-xl bg-brand-red hover:bg-brand-redHover text-white text-xs font-extrabold transition-colors';
+      pendingConfirmAction = onConfirm || null;
+      document.getElementById('runner-confirm-modal').classList.remove('hidden');
+    }
+
+    function closeRunnerConfirm() {
+      pendingConfirmAction = null;
+      document.getElementById('runner-confirm-modal').classList.add('hidden');
+    }
+
+    document.getElementById('runner-confirm-ok').addEventListener('click', () => {
+      const fn = pendingConfirmAction;
+      closeRunnerConfirm();
+      if (typeof fn === 'function') fn();
+    });
+
+    function confirmBackExit() {
+      if (Object.keys(userAnswers).length === 0) {
+        exitToLobby();
+        return;
+      }
+      openRunnerConfirm({
+        title: 'Exit Weekly Mock?',
+        message: 'Your current answers will not be submitted if you go back now.',
+        okLabel: 'Yes, Exit',
+        onConfirm: exitToLobby
+      });
+    }
+
     function exitToLobby() {
       if (timerInterval) clearInterval(timerInterval);
       closeMobilePalette();
+      closeRunnerConfirm();
       const lb = document.getElementById('all-assam-leaderboard');
       const lobby = document.getElementById('lobby-view');
       if (lb && lobby && lobby.children[1] !== lb) {
@@ -1084,11 +1147,18 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function submitTest(autoSubmitted) {
+    function submitTest(autoSubmitted, confirmed) {
       recordTimeOnCurrentQuestion();
       const answeredCount = Object.keys(userAnswers).length;
-      if (!autoSubmitted && answeredCount < activeQuestions.length) {
-        if (!confirm(`You have answered ${answeredCount} of ${activeQuestions.length} questions. Submit test now?`)) return;
+      if (!autoSubmitted && !confirmed && answeredCount < activeQuestions.length) {
+        openRunnerConfirm({
+          title: 'Submit Weekly Mock?',
+          message: `You have answered ${answeredCount} of ${activeQuestions.length} questions. Submit test now?`,
+          okLabel: 'Submit Test',
+          okClass: 'py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold transition-colors',
+          onConfirm: () => submitTest(false, true)
+        });
+        return;
       }
 
       if (timerInterval) clearInterval(timerInterval);
