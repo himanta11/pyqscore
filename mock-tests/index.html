@@ -347,14 +347,75 @@
     <!-- =================================================================== -->
     <div id="lobby-view" class="space-y-8">
 
+      <!-- ADRE 3.0 Weekly Mock Hero Section (Shown for Weekly Mock mode) -->
+      <section id="weekly-hero-section" class="hidden relative card-beige rounded-3xl p-6 sm:p-10 lg:p-12 border border-beige-border overflow-hidden shadow-warm-md">
+        <!-- Subtle Ambient Glow -->
+        <div class="absolute -top-24 -left-24 w-80 h-80 bg-brand-red/5 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-80 h-80 bg-amber-500/5 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          <!-- Left Copy (7 cols) -->
+          <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-redLight border border-brand-red/20 text-brand-red text-xs font-extrabold uppercase tracking-wider">
+              <span class="w-2 h-2 rounded-full bg-brand-red animate-pulse"></span>
+              <span>ADRE 3.0 Live Simulation • Grade III &amp; IV</span>
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-black text-brand-dark tracking-tight leading-[1.16]">
+              ADRE 3.0 Weekly Mock Test Online <span class="text-brand-red">(Assamese &amp; English)</span>
+            </h1>
+
+            <p class="text-sm sm:text-base md:text-lg text-brand-slate leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              Free ADRE 3.0 Weekly Mock (Grade III &amp; IV) on PYQScore. See your <strong class="text-brand-dark font-bold">All-Assam Rank</strong> with live timer, <span class="px-1.5 py-0.5 rounded bg-brand-redLight text-brand-red font-mono font-bold text-xs sm:text-sm">-0.25</span> marking, bilingual solutions &amp; speed diagnostics.
+            </p>
+
+            <!-- Feature Metric Pills -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 max-w-2xl mx-auto lg:mx-0 text-left pt-1">
+              <div class="px-3 py-2.5 rounded-xl bg-beige-50 border border-beige-border">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-stone-500">Questions</div>
+                <div class="text-sm font-black text-brand-dark">150 MCQs</div>
+              </div>
+              <div class="px-3 py-2.5 rounded-xl bg-beige-50 border border-beige-border">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-stone-500">Duration</div>
+                <div class="text-sm font-black text-brand-dark">Live Timer</div>
+              </div>
+              <div class="px-3 py-2.5 rounded-xl bg-beige-50 border border-beige-border">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-stone-500">Marking</div>
+                <div class="text-sm font-black text-brand-red font-mono">+1.00 / -0.25</div>
+              </div>
+              <div class="px-3 py-2.5 rounded-xl bg-beige-50 border border-beige-border">
+                <div class="text-[10px] font-bold uppercase tracking-wider text-stone-500">Medium</div>
+                <div class="text-sm font-black text-emerald-700">অসমীয়া &amp; ENG</div>
+              </div>
+            </div>
+
+            <!-- Action CTAs -->
+            <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3">
+              <button type="button" onclick="startWeeklyMockFromHero()" class="px-7 py-3.5 rounded-2xl bg-brand-red hover:bg-brand-redHover text-white font-extrabold text-sm shadow-brand-glow transition-all hover:scale-[1.02] active:scale-95 flex items-center gap-2">
+                <span>Start ADRE 3.0 Weekly Mock</span>
+                <span>→</span>
+              </button>
+              <button type="button" onclick="toggleGlobalLang()" class="px-4 py-3.5 rounded-2xl bg-white hover:bg-beige-50 text-brand-dark border border-beige-border hover:border-brand-red font-bold text-xs sm:text-sm transition-all">
+                <span id="weekly-lang-label">Language: EN / অসমীয়া</span>
+              </button>
+              <a href="../mock-tests/?grade=GRADE_3" class="px-4 py-3.5 rounded-2xl bg-beige-100 hover:bg-beige-200 text-stone-700 font-bold text-xs sm:text-sm transition-all">
+                Grade III Mocks
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Banner Illustration (5 cols) -->
+          <div class="lg:col-span-5 flex items-center justify-center relative">
+            <div class="absolute inset-4 bg-brand-red/10 blur-3xl rounded-full pointer-events-none"></div>
+            <img src="../asset/adre-weekly-mock-hero.webp" alt="ADRE 3.0 Weekly Mock Test Online (Assamese & English) - Assam aspirants taking mock test" class="relative w-full max-w-[260px] sm:max-w-[320px] lg:max-w-[370px] h-auto object-contain drop-shadow-xl select-none" loading="eager">
+          </div>
+        </div>
+      </section>
+
       <!-- Hero Banner -->
-      <section class="card-beige rounded-3xl p-6 sm:p-8 border border-beige-border space-y-5">
+      <section id="lobby-hero-card" class="card-beige rounded-3xl p-6 sm:p-8 border border-beige-border space-y-5">
         <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
           <div class="space-y-2 max-w-3xl">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-redLight border border-brand-red/20 text-brand-red text-xs font-bold uppercase tracking-wider">
-              <span class="w-2 h-2 rounded-full bg-brand-red animate-pulse"></span>
-              <span id="lobby-badge-text">Live Synced With PYQScore App Backend</span>
-            </div>
             <h1 class="text-2xl sm:text-4xl font-black text-brand-dark tracking-tight" id="lobby-heading">
               ADRE 3.0 Grade III &amp; IV Online Mock Tests
             </h1>
@@ -899,29 +960,57 @@
 
     function setViewMode(mode) {
       currentViewMode = mode;
+      const weeklyHero = document.getElementById('weekly-hero-section');
+      const heroCard = document.getElementById('lobby-hero-card');
       const heading = document.getElementById('lobby-heading');
       const secTitle = document.getElementById('papers-section-title');
       const secDesc = document.getElementById('papers-section-desc');
+      const searchEl = document.getElementById('lobby-search');
+
+      if (weeklyHero) {
+        weeklyHero.classList.toggle('hidden', mode !== 'WEEKLY');
+      }
+      if (heroCard) {
+        heroCard.classList.toggle('hidden', mode === 'WEEKLY');
+      }
+
       if (mode === 'WEEKLY') {
-        heading.textContent = 'ADRE 3.0 Weekly Mocktest';
-        secTitle.textContent = 'ADRE 3.0 Weekly Mock';
-        secDesc.textContent = 'Live weekly full-length 150-question simulation calibrated for ADRE 3.0.';
+        document.title = 'ADRE 3.0 Weekly Mock Test Online (Assamese & English) | PYQScore';
+        if (searchEl) searchEl.value = '';
+        if (heading) heading.textContent = 'ADRE 3.0 Weekly Mock Test Online (Assamese & English)';
+        if (secTitle) secTitle.textContent = 'Live Weekly Mock Paper';
+        if (secDesc) secDesc.textContent = 'Free ADRE 3.0 Weekly Mock (Grade III & IV) with live timer, -0.25 negative marking & bilingual solutions.';
       } else if (mode === 'GRADE_3') {
-        heading.textContent = 'ADRE 3.0 Grade III Mock Tests';
-        secTitle.textContent = 'Grade III Mock Tests Only';
-        secDesc.textContent = 'All official SLRC 2022 & 2024 ADRE Grade III mock test papers with -0.25 negative marking.';
+        document.title = 'ADRE 3.0 Grade III Mock Tests Online | PYQScore';
+        if (heading) heading.textContent = 'ADRE 3.0 Grade III Mock Tests';
+        if (secTitle) secTitle.textContent = 'Grade III Mock Tests Only';
+        if (secDesc) secDesc.textContent = 'All official SLRC 2022 & 2024 ADRE Grade III mock test papers with -0.25 negative marking.';
       } else if (mode === 'GRADE_4') {
-        heading.textContent = 'ADRE Grade IV Mock Tests';
-        secTitle.textContent = 'Grade IV Mock Tests Only';
-        secDesc.textContent = 'All official SLRC 2022 & 2024 ADRE Grade IV mock test papers with real exam timer.';
+        document.title = 'ADRE Grade IV Mock Tests Online | PYQScore';
+        if (heading) heading.textContent = 'ADRE Grade IV Mock Tests';
+        if (secTitle) secTitle.textContent = 'Grade IV Mock Tests Only';
+        if (secDesc) secDesc.textContent = 'All official SLRC 2022 & 2024 ADRE Grade IV mock test papers with real exam timer.';
       } else if (mode === 'SYLLABUS') {
-        heading.textContent = 'ADRE Topic-Wise Syllabus Mock Tests';
+        document.title = 'ADRE Topic-Wise Syllabus Mock Tests | PYQScore';
+        if (heading) heading.textContent = 'ADRE Topic-Wise Syllabus Mock Tests';
       } else {
-        heading.textContent = 'ADRE 3.0 Grade III & IV Online Mock Tests';
-        secTitle.textContent = 'Full-Length & Previous Paper Mock Tests';
-        secDesc.textContent = 'Simulate official ADRE 3.0 & SLRC Grade III / IV question papers with countdown timer and -0.25 negative marking.';
+        document.title = 'Live ADRE 3.0 Grade III & IV Mock Tests Online | PYQScore';
+        if (heading) heading.textContent = 'ADRE 3.0 Grade III & IV Online Mock Tests';
+        if (secTitle) secTitle.textContent = 'Full-Length & Previous Paper Mock Tests';
+        if (secDesc) secDesc.textContent = 'Simulate official ADRE 3.0 & SLRC Grade III / IV question papers with countdown timer and -0.25 negative marking.';
       }
       renderLobby();
+    }
+
+    function startWeeklyMockFromHero() {
+      const weeklyPaper = allPapers.find(p => p.id === 'adre_3_0_weekly_mock' || /weekly/i.test(p.title || ''));
+      if (weeklyPaper) {
+        const isPro = API.hasPremiumAccess(currentProfile);
+        const isLocked = !weeklyPaper.is_free && !isPro;
+        startExamPaperTest(weeklyPaper.id, isLocked);
+      } else {
+        document.getElementById('papers-section').scrollIntoView({ behavior: 'smooth' });
+      }
     }
 
     function setSubjectFilter(subj) {
@@ -932,8 +1021,11 @@
 
     function toggleGlobalLang() {
       currentLang = currentLang === 'en' ? 'as' : 'en';
-      document.getElementById('lobby-lang-label').textContent =
-        currentLang === 'as' ? 'Language: অসমীয়া (Active)' : 'Language: English (Active)';
+      const labelText = currentLang === 'as' ? 'Language: অসমীয়া (Active)' : 'Language: English (Active)';
+      const lbl1 = document.getElementById('lobby-lang-label');
+      const lbl2 = document.getElementById('weekly-lang-label');
+      if (lbl1) lbl1.textContent = labelText;
+      if (lbl2) lbl2.textContent = labelText;
       renderLobby();
     }
 
