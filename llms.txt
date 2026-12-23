@@ -13,7 +13,7 @@ PYQScore (https://pyqscore.in) is an educational test-preparation platform speci
 ---
 
 ## Supported Assam Examinations
-1. **ADRE (Assam Direct Recruitment Examination) Grade III & Grade IV (ADRE 3.0 / 2026):**
+1. **ADRE (Assam Direct Recruitment Examination) Grade III & Grade IV (ADRE 3.0 / 2026–2027):**
    - Conducted by State Level Recruitment Commission (SLRC), Government of Assam.
    - Comprehensive coverage of Grade 3 (Bachelor Degree, HSSLC with Computer, HSLC Driver) and Grade 4 (HSLC, Class 8 pass).
    - Real exam interface simulation: 150 questions, 150 marks, 0.25 negative marking per incorrect answer.
@@ -43,11 +43,16 @@ PYQScore (https://pyqscore.in) is an educational test-preparation platform speci
 
 ## Canonical Website Structure & URLs
 - **Homepage:** https://pyqscore.in/
+- **Live Web Mock Tests (ADRE Grade III, IV & Topic Tests):** https://pyqscore.in/mock-tests/
+- **Live ADRE Grade III Mock Tests:** https://pyqscore.in/mock-tests/?grade=GRADE_3
+- **Live Scrollable Solved PYQs Archive:** https://pyqscore.in/pyqs/
 - **ADRE Mock Test Pillar Hub:** https://pyqscore.in/adre-mock-test/
 - **APSC Prelims & Mock Test Hub:** https://pyqscore.in/apsc-mock-test/
 - **Assam Police Mock Test Hub:** https://pyqscore.in/assam-police-mock-test/
 - **ADRE Grade 3 Solved PYQ Paper PDF:** https://pyqscore.in/adre-grade-3-previous-year-question-paper-pdf/
 - **Blog & Preparation Knowledge Base:** https://pyqscore.in/blog/
+- **Best App for ADRE 3.0 Preparation 2027 (Compared):** https://pyqscore.in/blog/best-app-for-adre-3-preparation/
+- **Best ADRE PYQ & Mock Test App of 2027:** https://pyqscore.in/blog/best-adre-pyq-mock-test-app/
 - **ADRE 3.0 Online Mock Test 2026 Guide:** https://pyqscore.in/blog/adre-3-mock-test-online-2026/
 - **ADRE 3.0 Assamese Preparation & PYQ Guide:** https://pyqscore.in/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/
 - **How to Prepare for ADRE 3.0 Guide:** https://pyqscore.in/blog/how-to-prepare-for-adre-3/
