@@ -29,6 +29,17 @@
     return grade.replace(/_/g, ' ');
   }
 
+  // Strip 4-digit year markers from mock test card/runner titles
+  function formatMockTitle(title) {
+    if (!title) return 'Mock Test';
+    return String(title)
+      .replace(/\s*\((?:19|20)\d{2}(?:\s*[-–—]\s*(?:19|20)?\d{2,4})?\)\s*/g, ' ')
+      .replace(/\s*\b(?:19|20)\d{2}\b(?:\s*[—–-]\s*)?/g, ' ')
+      .replace(/\s{2,}/g, ' ')
+      .replace(/^[\s—–-]+|[\s—–-]+$/g, '')
+      .trim() || String(title);
+  }
+
   // Resolve diagram asset paths safely
   function resolveDiagramUrl(path) {
     if (!path) return null;
@@ -601,9 +612,9 @@
       if (state.activeTab === 'top3') {
         const topList = state.topThree.length ? state.topThree : state.items.slice(0, 3);
         const medals = [
-          { idx: 0, label: 'Rank #1', badge: '🥇', cardCls: 'bg-amber-50/70 border-amber-300' },
-          { idx: 1, label: 'Rank #2', badge: '🥈', cardCls: 'bg-stone-50 border-stone-300' },
-          { idx: 2, label: 'Rank #3', badge: '🥉', cardCls: 'bg-orange-50/50 border-orange-200' }
+          { idx: 0, label: 'Rank #1', badge: '🥇', cardCls: 'bg-gradient-to-br from-amber-100 via-yellow-50 to-amber-200/80 border-amber-400', labelCls: 'text-amber-900' },
+          { idx: 1, label: 'Rank #2', badge: '🥈', cardCls: 'bg-gradient-to-br from-slate-100 via-stone-100 to-slate-200/80 border-slate-300', labelCls: 'text-slate-700' },
+          { idx: 2, label: 'Rank #3', badge: '🥉', cardCls: 'bg-gradient-to-br from-orange-100 via-amber-50 to-orange-200/75 border-orange-300', labelCls: 'text-orange-900' }
         ];
         tableWrap.classList.add('hidden');
         moreWrap.classList.add('hidden');
@@ -612,12 +623,12 @@
           podiumBox.innerHTML = medals.slice(0, topList.length).map(m => {
             const r = topList[m.idx];
             return `
-              <div class="p-4 sm:p-5 rounded-2xl border ${m.cardCls} flex items-center justify-between gap-3 shadow-warm-sm">
+              <div class="p-4 sm:p-5 rounded-2xl border-2 ${m.cardCls} flex items-center justify-between gap-3 shadow-warm-sm">
                 <div class="min-w-0 flex-1 space-y-1">
-                  <div class="text-[11px] font-bold text-stone-500 flex items-center gap-1">${m.badge} ${m.label}</div>
+                  <div class="text-[11px] font-extrabold ${m.labelCls} flex items-center gap-1">${m.badge} ${m.label}</div>
                   <div class="text-sm sm:text-base font-black text-brand-dark truncate">${escHtml(r.username || 'Aspirant')}</div>
                 </div>
-                <div class="text-sm sm:text-base font-mono font-black text-brand-red shrink-0">${formatScore(r.score)}</div>
+                <div class="px-2.5 py-1 rounded-xl bg-white/85 border border-black/5 text-sm sm:text-base font-mono font-black text-brand-red shrink-0 shadow-xs">${formatScore(r.score)}</div>
               </div>
             `;
           }).join('');
@@ -697,6 +708,7 @@
     client,
     SUPABASE_URL,
     formatGradeLabel,
+    formatMockTitle,
     resolveDiagramUrl,
     fetchSubjects,
     fetchExamPapers,

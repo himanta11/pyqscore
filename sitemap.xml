@@ -54,11 +54,11 @@
   <!-- ADRE 3.0 Grade III Mock Tests Individual Hub -->
   <url>
     <loc>https://pyqscore.in/adre-grade-3-mock-tests/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://pyqscore.in/asset/adre-mock-test-online-hero-banner.jpg</image:loc>
+      <image:loc>https://pyqscore.in/asset/adre-grade-3-mock-hero.webp</image:loc>
       <image:title>ADRE 3.0 Grade III Mock Tests Online Assamese and English</image:title>
     </image:image>
   </url>
@@ -234,14 +234,6 @@
   <!-- About Us -->
   <url>
     <loc>https://pyqscore.in/about/</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.70</priority>
-  </url>
-
-  <!-- Educator & Partner Program -->
-  <url>
-    <loc>https://pyqscore.in/affiliate/</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>

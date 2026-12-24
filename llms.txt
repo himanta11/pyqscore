@@ -62,7 +62,6 @@ PYQScore (https://pyqscore.in) is an educational test-preparation platform speci
 - **Assam Police Constable Exam Strategy Guide:** https://pyqscore.in/blog/assam-police-constable-exam/
 - **Assam Job Notifications & Recruitment Tracker:** https://pyqscore.in/job-notifications/
 - **About Scholar Academy & PYQScore:** https://pyqscore.in/about/
-- **Educator & Mentor Partnership Program:** https://pyqscore.in/affiliate/
 - **Privacy Policy:** https://pyqscore.in/privacy-policy/
 - **Terms and Conditions:** https://pyqscore.in/terms/
 - **XML Sitemap:** https://pyqscore.in/sitemap.xml
