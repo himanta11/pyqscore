@@ -4,9 +4,7 @@
 ## About PYQScore
 PYQScore (https://pyqscore.in) is an educational test-preparation platform specifically designed for aspirants preparing for Assam state government recruitment examinations. PYQScore is academically affiliated with **Scholar Academy of Learning** (https://salcoaching.in), a leading competitive coaching institute headquartered in Dibrugarh, Assam.
 
-- **Headquarters:** Inland Water Transport Office Building, near St. Jude School, Lachit Nagar, Chowkidingee, Dibrugarh, Assam – 786001, India.
-- **Academic Partner:** Scholar Academy of Learning (https://salcoaching.in), Dibrugarh & Tezpur, Assam.
-- **Helpline / Contacts:** +91 86387 57905 | +91 95086 02878
+- **Academic Partner:** Scholar Academy of Learning (https://salcoaching.in), Assam.
 - **Official Support Email:** pyqscoreapp@gmail.com
 - **Official Android App:** PYQScore : ADRE Mocktest & PYQ (Google Play Store: com.pyqscore.app)
 
@@ -73,5 +71,3 @@ PYQScore (https://pyqscore.in) is an educational test-preparation platform speci
 All mock test question banks, syllabus guides, and answer keys are curated and reviewed by the editorial faculty of **Scholar Academy of Learning, Dibrugarh** in collaboration with the PYQScore Academic Board.
 
 - **Website:** https://salcoaching.in
-- **Location:** Lachit Nagar, Chowkidingee, Dibrugarh, Assam
-- **Contact:** +91 86387 57905 / +91 95086 02878
