@@ -45,7 +45,8 @@ PYQScore (https://pyqscore.in) is an educational test-preparation platform speci
 - **Homepage:** https://pyqscore.in/
 - **ADRE 3.0 Weekly Mock Test Online:** https://pyqscore.in/adre-weekly-mock/
 - **Live ADRE Grade III Mock Tests:** https://pyqscore.in/adre-grade-3-mock-tests/
-- **Live Web Mock Tests (ADRE Grade IV & Topic Tests):** https://pyqscore.in/mock-tests/
+- **Live ADRE Grade IV Mock Tests:** https://pyqscore.in/adre-grade-4-mock-tests/
+- **Live Web Mock Tests (Topic Tests & Archive):** https://pyqscore.in/mock-tests/
 - **Live Scrollable Solved PYQs Archive:** https://pyqscore.in/pyqs/
 - **ADRE Mock Test Pillar Hub:** https://pyqscore.in/adre-mock-test/
 - **APSC Prelims & Mock Test Hub:** https://pyqscore.in/apsc-mock-test/

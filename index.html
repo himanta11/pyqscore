@@ -265,6 +265,27 @@
       transform: translateX(3px);
     }
 
+    /* Mock Test Marquee */
+    @keyframes marqueeScrollLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScrollLeft 36s linear infinite;
+    }
+    .marquee-wrap:hover .marquee-track {
+      animation-play-state: paused;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track {
+        animation: none;
+        width: 100%;
+        overflow-x: auto;
+      }
+    }
+
     /* Custom Scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
@@ -318,76 +339,13 @@
                 ADRE 3.0 Weekly Mock
               </a>
 
-              <!-- Nested Dropdown: ADRE 3.0 Grade III Mock Tests (Only Grade 3 Mocks) -->
-              <div class="relative group/g3">
-                <a href="./adre-grade-3-mock-tests/" class="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                  <span>ADRE 3.0 Grade III Mock Tests</span>
-                  <svg class="w-3.5 h-3.5 text-stone-400 group-hover/g3:text-brand-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                </a>
-                <div class="hidden group-hover/g3:block absolute left-full top-0 pl-1.5 z-50 w-72">
-                  <div class="bg-white rounded-2xl shadow-xl border border-stone-200/90 p-2 space-y-1 max-h-[420px] overflow-y-auto">
-                    <a href="./adre-grade-3-mock-tests/" class="block px-3 py-2 rounded-xl text-xs font-bold text-brand-red bg-brand-redLight/50 hover:bg-brand-redLight transition-colors">
-                      All Grade III Mock Tests
-                    </a>
-                    <div class="h-px bg-stone-100 my-1"></div>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade III Paper III
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3_english" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade III Paper III (English)
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper4" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade III Paper IV
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper4_english" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade III Paper IV (English)
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper5" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade III Paper V
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper5_english" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade III Paper V (English)
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_gk_ca" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade III GK &amp; Current Affairs
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2022_grade3_paper3" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      ADRE Grade III 2022 — Paper III
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2022_grade3_paper4" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      ADRE Grade III 2022 — Paper IV
-                    </a>
-                    <a href="./adre-grade-3-mock-tests/?paper=slrc_2022_grade3_paper5" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      ADRE Grade III 2022 — Paper V
-                    </a>
-                  </div>
-                </div>
-              </div>
+              <a href="./adre-grade-3-mock-tests/" class="block px-3 py-2 rounded-xl text-xs font-semibold text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
+                ADRE 3.0 Grade III Mock Tests
+              </a>
 
-              <!-- Nested Dropdown: ADRE Grade IV Mock Tests (Only Grade 4 Mocks) -->
-              <div class="relative group/g4">
-                <a href="./mock-tests/?grade=GRADE_4" class="flex items-center justify-between px-3 py-2 rounded-xl text-xs font-semibold text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                  <span>ADRE Grade IV Mock Tests</span>
-                  <svg class="w-3.5 h-3.5 text-stone-400 group-hover/g4:text-brand-red shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                </a>
-                <div class="hidden group-hover/g4:block absolute left-full top-0 pl-1.5 z-50 w-64">
-                  <div class="bg-white rounded-2xl shadow-xl border border-stone-200/90 p-2 space-y-1">
-                    <a href="./mock-tests/?grade=GRADE_4" class="block px-3 py-2 rounded-xl text-xs font-bold text-brand-red bg-brand-redLight/50 hover:bg-brand-redLight transition-colors">
-                      All Grade IV Mock Tests
-                    </a>
-                    <div class="h-px bg-stone-100 my-1"></div>
-                    <a href="./mock-tests/?paper=slrc_2024_grade4_paper1" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      SLRC 2024 Grade IV Paper I
-                    </a>
-                    <a href="./mock-tests/?paper=slrc_2022_grade4_paper1" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      ADRE Grade IV 2022 Paper I
-                    </a>
-                    <a href="./mock-tests/?paper=slrc_2022_grade4_paper2" class="block px-3 py-1.5 rounded-xl text-xs font-medium text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
-                      ADRE Grade IV 2022 Paper II
-                    </a>
-                  </div>
-                </div>
-              </div>
+              <a href="./adre-grade-4-mock-tests/" class="block px-3 py-2 rounded-xl text-xs font-semibold text-stone-800 hover:text-brand-red hover:bg-brand-redLight/60 transition-colors">
+                ADRE Grade IV Mock Tests
+              </a>
             </div>
           </div>
         </div>
@@ -511,37 +469,8 @@
         <span class="text-xs font-bold text-stone-400 uppercase tracking-wider block mb-1">Mock Tests</span>
         <div class="pl-2 space-y-1 text-sm border-l-2 border-brand-red/40">
           <a href="./adre-weekly-mock/" onclick="toggleMobileNav()" class="block pl-3 py-1.5 text-stone-800 hover:text-brand-red font-medium">ADRE 3.0 Weekly Mock</a>
-          <div>
-            <button type="button" onclick="this.nextElementSibling.classList.toggle('hidden')" class="w-full flex items-center justify-between pl-3 pr-2 py-1.5 text-stone-800 hover:text-brand-red font-semibold text-left">
-              <span>ADRE 3.0 Grade III Mock Tests</span>
-              <svg class="w-3.5 h-3.5 text-stone-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-            <div class="hidden pl-5 space-y-1 pb-1 text-xs">
-              <a href="./adre-grade-3-mock-tests/" onclick="toggleMobileNav()" class="block py-1 font-bold text-brand-red">All Grade III Mock Tests</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade III Paper III</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3_english" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade III Paper III (English)</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper4" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade III Paper IV</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper4_english" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade III Paper IV (English)</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper5" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade III Paper V</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper5_english" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade III Paper V (English)</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_gk_ca" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade III GK &amp; CA</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2022_grade3_paper3" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">ADRE Grade III 2022 — Paper III</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2022_grade3_paper4" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">ADRE Grade III 2022 — Paper IV</a>
-              <a href="./adre-grade-3-mock-tests/?paper=slrc_2022_grade3_paper5" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">ADRE Grade III 2022 — Paper V</a>
-            </div>
-          </div>
-          <div>
-            <button type="button" onclick="this.nextElementSibling.classList.toggle('hidden')" class="w-full flex items-center justify-between pl-3 pr-2 py-1.5 text-stone-800 hover:text-brand-red font-semibold text-left">
-              <span>ADRE Grade IV Mock Tests</span>
-              <svg class="w-3.5 h-3.5 text-stone-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-            </button>
-            <div class="hidden pl-5 space-y-1 pb-1 text-xs">
-              <a href="./mock-tests/?grade=GRADE_4" onclick="toggleMobileNav()" class="block py-1 font-bold text-brand-red">All Grade IV Mock Tests</a>
-              <a href="./mock-tests/?paper=slrc_2024_grade4_paper1" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">SLRC 2024 Grade IV Paper I</a>
-              <a href="./mock-tests/?paper=slrc_2022_grade4_paper1" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">ADRE Grade IV 2022 Paper I</a>
-              <a href="./mock-tests/?paper=slrc_2022_grade4_paper2" onclick="toggleMobileNav()" class="block py-1 text-stone-600 hover:text-brand-red">ADRE Grade IV 2022 Paper II</a>
-            </div>
-          </div>
+          <a href="./adre-grade-3-mock-tests/" onclick="toggleMobileNav()" class="block pl-3 py-1.5 text-stone-800 hover:text-brand-red font-semibold">ADRE 3.0 Grade III Mock Tests</a>
+          <a href="./adre-grade-4-mock-tests/" onclick="toggleMobileNav()" class="block pl-3 py-1.5 text-stone-800 hover:text-brand-red font-semibold">ADRE Grade IV Mock Tests</a>
         </div>
       </div>
 
@@ -639,39 +568,7 @@
 
             </div>
 
-            <!-- Direct Web Practice Links -->
-            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs">
-              <a href="./adre-grade-3-mock-tests/" class="px-3.5 py-1.5 rounded-lg bg-brand-redLight hover:bg-brand-redMuted text-brand-red font-bold border border-brand-red/20 transition-colors">
-                ADRE Grade III Mock Tests →
-              </a>
-              <a href="./pyqs/" class="px-3.5 py-1.5 rounded-lg bg-white hover:bg-beige-100 text-brand-dark font-bold border border-beige-border transition-colors">
-                Scroll 970+ Solved PYQs Online →
-              </a>
-            </div>
 
-            <!-- Social Proof Bar -->
-            <div class="pt-4 border-t border-beige-border flex flex-wrap items-center justify-center lg:justify-start gap-y-3 gap-x-6 text-xs text-brand-muted">
-              
-              <!-- Mentors Facepile -->
-              <div class="flex items-center gap-2">
-                <div class="flex -space-x-2">
-                  <span class="w-7 h-7 rounded-full bg-brand-red text-white border-2 border-white flex items-center justify-center text-[10px] font-bold">DB</span>
-                  <span class="w-7 h-7 rounded-full bg-brand-dark text-white border-2 border-white flex items-center justify-center text-[10px] font-bold">PB</span>
-                  <span class="w-7 h-7 rounded-full bg-amber-600 text-white border-2 border-white flex items-center justify-center text-[10px] font-bold">AS</span>
-                  <span class="w-7 h-7 rounded-full bg-beige-200 border-2 border-white flex items-center justify-center text-[10px] font-bold text-brand-red">+10</span>
-                </div>
-                <span>Trusted by <strong class="text-brand-dark font-bold">10+ Assam Whiteboard Mentors</strong></span>
-              </div>
-
-              <!-- Metrics -->
-              <div class="flex items-center gap-2">
-                <span class="text-brand-red font-bold">●</span>
-                <span><strong class="text-brand-dark font-bold">40,000+ MCQs</strong> Calibrated</span>
-              </div>
-
-
-
-            </div>
 
           </div>
 
@@ -687,134 +584,405 @@
       </div>
     </section>
 
-    <!-- 3. THE PROBLEM VS. SOLUTION SECTION -->
-    <section class="py-20 bg-white border-y border-beige-border relative">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+    <!-- 3. ADRE 3.0 GRADE 3 & GRADE 4 MOCK TESTS MARQUEE -->
+    <section class="py-16 sm:py-20 bg-white border-y border-beige-border relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+
         <!-- Header -->
-        <div class="text-center max-w-3xl mx-auto space-y-4 mb-16">
+        <div class="text-center max-w-3xl mx-auto space-y-4">
           <span class="px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-brand-redLight text-brand-red border border-brand-red/30">
-            Why 94% Aspirants Fail Cutoff
+            Live Bilingual CBT Series
           </span>
           <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-dark">
-            The Harsh Truth About Reading PDFs vs. Active Recall
+            ADRE 3.0 Grade 3 &amp; Grade 4 Mock Tests
           </h2>
           <p class="text-brand-slate text-sm sm:text-base">
-            Reading static Telegram PDFs gives you a false sense of preparation. In the exam hall, the <strong class="text-brand-red font-bold">-0.25 penalty</strong> crushes unprepared guesses.
+            Attempt full-length SLRC Grade III &amp; Grade IV mock papers in Assamese &amp; English with <strong class="text-brand-red font-bold">-0.25 penalty</strong>, live countdown timer &amp; instant explanations.
           </p>
         </div>
 
-        <!-- Split Comparison Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
-          
-          <!-- Old Boring Way (Left) -->
-          <div class="bg-beige-50 rounded-2xl p-6 sm:p-8 border border-beige-border relative overflow-hidden flex flex-col justify-between shadow-warm-sm">
-            <div class="space-y-6">
-              <div class="flex items-center justify-between pb-4 border-b border-beige-border">
-                <div class="flex items-center gap-3">
-                  <div class="w-10 h-10 rounded-xl bg-stone-200 flex items-center justify-center text-brand-muted font-bold text-lg">
-                    ✕
-                  </div>
-                  <div>
-                    <h3 class="text-lg font-bold text-brand-dark">The Old Telegram PDF Way</h3>
-                    <p class="text-xs text-stone-500">Passive, chaotic & low retention</p>
-                  </div>
-                </div>
-                <span class="text-xs font-mono font-semibold text-stone-500">Ineffective</span>
-              </div>
+        <!-- Marquee Strip with Blurred Left & Right Ends -->
+        <div class="marquee-wrap relative overflow-hidden py-2">
+          <div class="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-32 z-10 bg-gradient-to-r from-white via-white/90 to-transparent backdrop-blur-[3px]" style="-webkit-mask-image: linear-gradient(to right, black 40%, transparent 100%); mask-image: linear-gradient(to right, black 40%, transparent 100%);"></div>
+          <div class="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-32 z-10 bg-gradient-to-l from-white via-white/90 to-transparent backdrop-blur-[3px]" style="-webkit-mask-image: linear-gradient(to left, black 40%, transparent 100%); mask-image: linear-gradient(to left, black 40%, transparent 100%);"></div>
 
-              <!-- List of pain points -->
-              <ul class="space-y-4 text-sm text-brand-slate">
-                <li class="flex items-start gap-3">
-                  <span class="text-stone-400 font-bold text-base mt-0.5">✕</span>
-                  <span><strong>Blurry Scanned PDFs:</strong> Squinting at low-resolution 2022 question papers with no clear answer keys.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-stone-400 font-bold text-base mt-0.5">✕</span>
-                  <span><strong>No Real-time Timer:</strong> You spend 4 minutes on a single math puzzle without knowing you ran out of exam time.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-stone-400 font-bold text-base mt-0.5">✕</span>
-                  <span><strong>Zero Negative Marking Discipline:</strong> You casually tick answers without experiencing the agonizing -0.25 marks deduction.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-stone-400 font-bold text-base mt-0.5">✕</span>
-                  <span><strong>Forgot Your Mistakes:</strong> Wrong answers are forgotten in 2 hours; no automated revision system or bookmark vault.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-stone-400 font-bold text-base mt-0.5">✕</span>
-                  <span><strong>Clunky 2014-era Portals:</strong> Coaching sites filled with spam ads, crashing servers, and zero Assamese language support.</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="mt-8 pt-4 border-t border-beige-border flex items-center justify-between text-xs text-stone-500 font-medium">
-              <span>Result: Low speed, panic in real exam</span>
-              <span class="text-brand-red font-bold font-mono">Cutoff Missed</span>
-            </div>
-          </div>
-
-          <!-- The PYQScore Way (Right Highlighted) -->
-          <div class="bg-white rounded-2xl p-6 sm:p-8 border-2 border-brand-red shadow-warm-lg relative overflow-hidden flex flex-col justify-between">
-            <div class="space-y-6">
-              <div class="flex flex-wrap sm:flex-nowrap items-center justify-between gap-x-3 gap-y-1.5 pb-4 border-b border-beige-border">
-                <div class="flex items-center gap-2.5 sm:gap-3">
-                  <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-brand-red text-white flex items-center justify-center font-bold text-base sm:text-lg shadow-sm shrink-0">
-                    ✓
+          <div class="marquee-track">
+            <div class="flex items-stretch gap-4 sm:gap-5 pr-4 sm:pr-5">
+              <a href="./adre-weekly-mock/" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      ADRE • Weekly
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-emerald-50 text-emerald-700 border-emerald-200">
+                      FREE
+                    </span>
                   </div>
-                  <div>
-                    <h3 class="text-base sm:text-lg font-bold text-brand-dark whitespace-nowrap">The PYQScore Engine</h3>
-                    <p class="text-[11px] sm:text-xs text-brand-red font-semibold whitespace-nowrap">Active recall & precision calibrated</p>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    ADRE 3.0 Weekly Mocktest
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
                   </div>
                 </div>
-                <span class="text-xs font-mono text-emerald-600 font-bold shrink-0">100% Exam Match</span>
-              </div>
-
-              <!-- List of solutions -->
-              <ul class="space-y-4 text-sm text-brand-dark">
-                <li class="flex items-start gap-3">
-                  <span class="text-brand-red font-bold text-base mt-0.5">✓</span>
-                  <span><strong>Instant Tap-to-Answer:</strong> High-speed interactive MCQ engine with immediate visual validation and deep explanations.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-brand-red font-bold text-base mt-0.5">✓</span>
-                  <span><strong>Calibrated -0.25 SLRC Penalty:</strong> Trains your brain on when to leave doubtful questions vs. educated elimination.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-brand-red font-bold text-base mt-0.5">✓</span>
-                  <span><strong>Automated "Mistake Vault":</strong> Every single wrong MCQ is logged automatically into your smart spaced-repetition deck.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-brand-red font-bold text-base mt-0.5">✓</span>
-                  <span><strong>Instant Bilingual Switch:</strong> Read questions in pristine Assamese (অসমীয়া) or English with a single instantaneous tap.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="text-brand-red font-bold text-base mt-0.5">✓</span>
-                  <span><strong>All-Assam State Leaderboard:</strong> Measure your percentile among 15,000+ serious candidates across all 35 Assam districts.</span>
-                </li>
-              </ul>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • Degree
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper III
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-4-mock-tests/?paper=slrc_2024_grade4_paper1" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade IV • HSLC
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-amber-50 text-amber-800 border-amber-200">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade IV Paper I
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 135 Questions • 135 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper4" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • HSSLC
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper IV
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-4-mock-tests/?paper=slrc_2022_grade4_paper2" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade IV • Class VIII
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-amber-50 text-amber-800 border-amber-200">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    ADRE Grade IV Paper II
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 135 Questions • 135 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper5" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • Driver
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper V
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 100 Questions • 120 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_gk_ca" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • GK & CA
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-emerald-50 text-emerald-700 border-emerald-200">
+                      BILINGUAL
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III GK & Current Affairs
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 100 Questions • 90 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3_english" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • English
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper III (English)
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
             </div>
-
-            <div class="mt-8 pt-4 border-t border-beige-border flex items-center justify-between text-xs">
-              <span class="text-brand-slate font-medium">Result: Maximum retention & speed</span>
-              <span class="text-brand-red font-black font-mono">Rank Secured ★</span>
+            <div class="flex items-stretch gap-4 sm:gap-5 pr-4 sm:pr-5" aria-hidden="true">
+              <a href="./adre-weekly-mock/" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      ADRE • Weekly
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-emerald-50 text-emerald-700 border-emerald-200">
+                      FREE
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    ADRE 3.0 Weekly Mocktest
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • Degree
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper III
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-4-mock-tests/?paper=slrc_2024_grade4_paper1" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade IV • HSLC
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-amber-50 text-amber-800 border-amber-200">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade IV Paper I
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 135 Questions • 135 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper4" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • HSSLC
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper IV
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-4-mock-tests/?paper=slrc_2022_grade4_paper2" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade IV • Class VIII
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-amber-50 text-amber-800 border-amber-200">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    ADRE Grade IV Paper II
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 135 Questions • 135 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper5" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • Driver
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper V
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 100 Questions • 120 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_gk_ca" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • GK & CA
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-emerald-50 text-emerald-700 border-emerald-200">
+                      BILINGUAL
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III GK & Current Affairs
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 100 Questions • 90 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
+              <a href="./adre-grade-3-mock-tests/?paper=slrc_2024_grade3_paper3_english" class="w-[270px] sm:w-[300px] shrink-0 bg-beige-50 hover:bg-white rounded-2xl p-5 border border-beige-border hover:border-brand-red shadow-warm-sm hover:shadow-warm-md transition-all flex flex-col justify-between gap-4 group">
+                <div class="space-y-2.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-white border border-beige-border text-stone-700">
+                      Grade III • English
+                    </span>
+                    <span class="px-2 py-0.5 rounded-md text-[10px] font-bold border bg-brand-redLight text-brand-red border-brand-red/20">
+                      CBT MOCK
+                    </span>
+                  </div>
+                  <h3 class="text-base font-extrabold text-brand-dark group-hover:text-brand-red transition-colors leading-snug">
+                    SLRC Grade III Paper III (English)
+                  </h3>
+                  <div class="text-[11px] text-stone-500 font-medium">
+                    📝 150 Questions • 150 Min • -0.25 Marking
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-stone-200/70 flex items-center justify-between text-xs font-extrabold text-brand-red">
+                  <span>Start Mock Test</span>
+                  <span class="group-hover:translate-x-1 transition-transform">→</span>
+                </div>
+              </a>
             </div>
           </div>
-
         </div>
 
-        <!-- View All Blogs Link Button -->
-        <div class="pt-10 text-center">
-          <a href="/blog/" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-2xl bg-white hover:bg-beige-100 text-brand-dark hover:text-brand-red border border-beige-border shadow-warm-sm font-extrabold text-sm transition-all hover:scale-105 active:scale-95">
-            <span>Explore All Preparation Guides & Study Hub</span>
-            <svg class="w-4 h-4 text-brand-red" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        <!-- Direct Hub CTAs -->
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <a href="./adre-grade-3-mock-tests/" class="px-6 py-3 rounded-2xl bg-brand-red hover:bg-brand-redHover text-white font-extrabold text-xs sm:text-sm shadow-brand-glow transition-all">
+            Grade III Mock Tests →
+          </a>
+          <a href="./adre-grade-4-mock-tests/" class="px-6 py-3 rounded-2xl bg-stone-900 hover:bg-stone-800 text-white font-extrabold text-xs sm:text-sm shadow-warm-sm transition-all">
+            Grade IV Mock Tests →
+          </a>
+          <a href="./adre-weekly-mock/" class="px-6 py-3 rounded-2xl bg-beige-50 hover:bg-beige-100 text-brand-dark border border-beige-border font-bold text-xs sm:text-sm transition-all">
+            Weekly Mock Test →
           </a>
         </div>
 
       </div>
     </section>
 
-    <!-- 4. CORE FEATURES GRID -->
+<!-- 4. CORE FEATURES GRID -->
     <section id="features" class="py-24 bg-beige-canvas relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
@@ -1487,7 +1655,7 @@
             <ul class="space-y-2.5 text-xs sm:text-[13px] font-medium text-white">
               <li><a href="./adre-weekly-mock/" class="hover:underline underline-offset-4">ADRE 3.0 Weekly Mock</a></li>
               <li><a href="./adre-grade-3-mock-tests/" class="hover:underline underline-offset-4">ADRE Grade III Mocks</a></li>
-              <li><a href="./mock-tests/?grade=GRADE_4" class="hover:underline underline-offset-4">ADRE Grade IV Mocks</a></li>
+              <li><a href="./adre-grade-4-mock-tests/" class="hover:underline underline-offset-4">ADRE Grade IV Mocks</a></li>
               <li><a href="./mock-tests/?mode=SYLLABUS" class="hover:underline underline-offset-4">Topic-Wise (49 Sets)</a></li>
               <li><a href="./mock-tests/" class="hover:underline underline-offset-4">All Mock Tests</a></li>
               <li><a href="https://play.google.com/store/apps/details?id=com.pyqscore.app" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-4">Android App</a></li>
