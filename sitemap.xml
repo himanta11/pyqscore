@@ -10,7 +10,7 @@
   <!-- Core Landing & Exam Pillar Hubs -->
   <url>
     <loc>https://pyqscore.in/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.00</priority>
     <image:image>
@@ -22,7 +22,7 @@
   <!-- ADRE 3.0 Mock Test Pillar Hub (Canonical Pillar) -->
   <url>
     <loc>https://pyqscore.in/adre-mock-test/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -34,7 +34,7 @@
   <!-- Live Web Mock Test Portal (Supabase Powered) -->
   <url>
     <loc>https://pyqscore.in/mock-tests/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
@@ -42,7 +42,7 @@
   <!-- ADRE 3.0 Weekly Mock Individual Hub -->
   <url>
     <loc>https://pyqscore.in/adre-weekly-mock/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
@@ -78,7 +78,7 @@
   <!-- Live Scrollable PYQ Archive (Supabase Powered) -->
   <url>
     <loc>https://pyqscore.in/pyqs/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
   </url>
@@ -86,7 +86,7 @@
   <!-- APSC CCE Prelims Mock Test Hub -->
   <url>
     <loc>https://pyqscore.in/apsc-mock-test/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -98,7 +98,7 @@
   <!-- Assam Police Mock Test Hub -->
   <url>
     <loc>https://pyqscore.in/assam-police-mock-test/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -110,7 +110,7 @@
   <!-- ADRE Grade 3 Solved PYQ Paper PDF -->
   <url>
     <loc>https://pyqscore.in/adre-grade-3-previous-year-question-paper-pdf/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -122,7 +122,7 @@
   <!-- ADRE Grade 4 & Solved Previous Year Question Papers -->
   <url>
     <loc>https://pyqscore.in/adre-mock-test-previous-year-paper/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <image:image>
@@ -134,7 +134,7 @@
   <!-- Blog & Preparation Guides Hub -->
   <url>
     <loc>https://pyqscore.in/blog/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -142,7 +142,7 @@
   <!-- Blog: Best App for ADRE 3.0 Preparation 2027 -->
   <url>
     <loc>https://pyqscore.in/blog/best-app-for-adre-3-preparation/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -154,7 +154,7 @@
   <!-- Blog: Best ADRE PYQ & Mock Test App of 2027 -->
   <url>
     <loc>https://pyqscore.in/blog/best-adre-pyq-mock-test-app/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -166,7 +166,7 @@
   <!-- Blog: ADRE 3.0 Mock Test Online 2026 -->
   <url>
     <loc>https://pyqscore.in/blog/adre-3-mock-test-online-2026/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -178,7 +178,7 @@
   <!-- Blog: ADRE 3.0 Preparation PYQ Free Mock Test App Assamese -->
   <url>
     <loc>https://pyqscore.in/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -190,7 +190,7 @@
   <!-- Blog: How to Prepare for ADRE 3.0 -->
   <url>
     <loc>https://pyqscore.in/blog/how-to-prepare-for-adre-3/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.82</priority>
     <image:image>
@@ -202,7 +202,7 @@
   <!-- Blog: Why Solving PYQs Is Key to Cracking Assam Competitive Exams -->
   <url>
     <loc>https://pyqscore.in/blog/why-solving-pyqs-is-key-to-cracking-assam-competitive-exams/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -214,7 +214,7 @@
   <!-- Blog: Top 100 Repeated Assam GK Questions -->
   <url>
     <loc>https://pyqscore.in/blog/top-100-repeated-assam-gk-questions/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.82</priority>
     <image:image>
@@ -226,7 +226,7 @@
   <!-- Blog: Assam Police Constable Exam Guide -->
   <url>
     <loc>https://pyqscore.in/blog/assam-police-constable-exam/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.82</priority>
     <image:image>
@@ -238,7 +238,7 @@
   <!-- Job Notifications -->
   <url>
     <loc>https://pyqscore.in/job-notifications/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.80</priority>
   </url>
@@ -246,7 +246,7 @@
   <!-- About Us -->
   <url>
     <loc>https://pyqscore.in/about/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -254,13 +254,13 @@
   <!-- Terms and Privacy -->
   <url>
     <loc>https://pyqscore.in/terms/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
   </url>
   <url>
     <loc>https://pyqscore.in/privacy-policy/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
   </url>

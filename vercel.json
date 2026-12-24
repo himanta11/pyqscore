@@ -259,6 +259,96 @@
       "source": "/privacy/",
       "destination": "/privacy-policy/",
       "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/adre-mock-test/index.html",
+      "destination": "/adre-mock-test/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+/index.html",
+      "destination": "/:path+/",
+      "permanent": true
+    },
+    {
+      "source": "/adre-3-weekly-mock-test",
+      "destination": "/adre-weekly-mock/",
+      "permanent": true
+    },
+    {
+      "source": "/adre-3-weekly-mock-test/",
+      "destination": "/adre-weekly-mock/",
+      "permanent": true
+    },
+    {
+      "source": "/adre-weekly-mock.html",
+      "destination": "/adre-weekly-mock/",
+      "permanent": true
+    },
+    {
+      "source": "/adre-grade-3-mock-tests.html",
+      "destination": "/adre-grade-3-mock-tests/",
+      "permanent": true
+    },
+    {
+      "source": "/adre-grade-4-mock-tests.html",
+      "destination": "/adre-grade-4-mock-tests/",
+      "permanent": true
+    },
+    {
+      "source": "/mock-tests.html",
+      "destination": "/mock-tests/",
+      "permanent": true
+    },
+    {
+      "source": "/pyqs.html",
+      "destination": "/pyqs/",
+      "permanent": true
+    },
+    {
+      "source": "/apsc-mock-test.html",
+      "destination": "/apsc-mock-test/",
+      "permanent": true
+    },
+    {
+      "source": "/assam-police-mock-test.html",
+      "destination": "/assam-police-mock-test/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy/",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/terms/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/best-app-for-adre-3-preparation",
+      "destination": "/blog/best-app-for-adre-3-preparation/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/best-app-for-adre-3-preparation/",
+      "destination": "/blog/best-app-for-adre-3-preparation/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/best-adre-pyq-mock-test-app",
+      "destination": "/blog/best-adre-pyq-mock-test-app/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/best-adre-pyq-mock-test-app/",
+      "destination": "/blog/best-adre-pyq-mock-test-app/",
+      "permanent": true
     }
   ],
   "headers": [
