@@ -276,13 +276,8 @@
       "permanent": true
     },
     {
-      "source": "/adre-3-weekly-mock-test",
-      "destination": "/adre-weekly-mock/",
-      "permanent": true
-    },
-    {
-      "source": "/adre-3-weekly-mock-test/",
-      "destination": "/adre-weekly-mock/",
+      "source": "/adre-3-weekly-mock-test.html",
+      "destination": "/adre-3-weekly-mock-test/",
       "permanent": true
     },
     {

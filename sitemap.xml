@@ -39,6 +39,18 @@
     <priority>0.95</priority>
   </url>
 
+  <!-- ADRE 3.0 Weekly Mock Test Guide & Rank Landing Page -->
+  <url>
+    <loc>https://pyqscore.in/adre-3-weekly-mock-test/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <image:image>
+      <image:loc>https://pyqscore.in/asset/adre-weekly-mock-hero.webp</image:loc>
+      <image:title>ADRE 3.0 Weekly Mock Test Online Assamese and English</image:title>
+    </image:image>
+  </url>
+
   <!-- ADRE 3.0 Weekly Mock Individual Hub -->
   <url>
     <loc>https://pyqscore.in/adre-weekly-mock/</loc>

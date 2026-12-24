@@ -36,111 +36,109 @@
   <!-- Schema.org JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "@id": "https://pyqscore.in/#website",
-        "url": "https://pyqscore.in/",
-        "name": "PYQScore",
-        "description": "The All-in-One Mock Test & PYQ App for Assam Govt Exams",
-        "inLanguage": ["en-IN", "as-IN"],
-        "publisher": {
-          "@id": "https://pyqscore.in/#organization"
-        }
-      },
-      {
-        "@type": "EducationalOrganization",
-        "@id": "https://pyqscore.in/#organization",
-        "name": "PYQScore",
-        "url": "https://pyqscore.in/",
-        "logo": "https://pyqscore.in/asset/favicon.png",
-        "email": "pyqscoreapp@gmail.com",
-        "description": "Bilingual Assamese and English mock test and Previous Year Question (PYQ) preparation platform for ADRE 3.0, Assam Police, and APSC exams.",
-        "parentOrganization": {
-          "@type": "EducationalOrganization",
-          "name": "Scholar Academy of Learning",
-          "url": "https://salcoaching.in/"
-        },
-        "sameAs": [
-          "https://play.google.com/store/apps/details?id=com.pyqscore.app",
-          "https://www.youtube.com/@PYQScore",
-          "https://www.instagram.com/pyqscore.app?knvt=bzQzdDJkajg4NmZr",
-          "https://www.facebook.com/share/1EC8AvtAfi/"
-        ]
-      },
-      {
-        "@type": "MobileApplication",
-        "@id": "https://pyqscore.in/#app",
-        "name": "PYQScore: ADRE Mock Test & PYQ",
-        "operatingSystem": "Android",
-        "applicationCategory": "EducationalApplication",
-        "downloadUrl": "https://play.google.com/store/apps/details?id=com.pyqscore.app",
-        "inLanguage": ["en-IN", "as-IN"],
-        "offers": [
-          {
-            "@type": "Offer",
-            "name": "Free Demo & Guest Mode",
-            "price": "0",
-            "priceCurrency": "INR"
-          },
-          {
-            "@type": "Offer",
-            "name": "Monthly Pro Pass (30 Days)",
-            "price": "129",
-            "priceCurrency": "INR"
-          },
-          {
-            "@type": "Offer",
-            "name": "3-Month Pro Pass (90 Days)",
-            "price": "249",
-            "priceCurrency": "INR"
-          }
-        ],
-        "publisher": {
-          "@id": "https://pyqscore.in/#organization"
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://pyqscore.in/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Is PYQScore available in both Assamese and English?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. PYQScore provides bilingual mock tests, previous year questions, and step-by-step explanations in both Assamese and English with an instant language toggle."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does PYQScore follow the official SLRC ADRE -0.25 negative marking pattern?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. ADRE Grade 3 and Grade 4 mock tests on PYQScore award +1.00 mark for each correct answer, deduct -0.25 marks for each incorrect answer, and apply 0 penalty for unattempted questions."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How much does the PYQScore Pro Pass cost?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "PYQScore includes a free demo and Guest Mode. Paid Pro Passes are billed via Google Play In-App Billing at Rs. 129 for 30 days and Rs. 249 for 90 days."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I attempt mock tests offline on the PYQScore Android app?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Downloaded chapter drills and practice sets work offline using local device storage and sync automatically when internet connectivity returns."
-            }
-          }
-        ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://pyqscore.in/#website",
+      "url": "https://pyqscore.in/",
+      "name": "PYQScore",
+      "description": "The All-in-One Mock Test & PYQ App for Assam Govt Exams",
+      "inLanguage": [
+        "en-IN",
+        "as-IN"
+      ],
+      "publisher": {
+        "@id": "https://pyqscore.in/#organization"
       }
-    ]
-  }
+    },
+    {
+      "@type": [
+        "Organization",
+        "EducationalOrganization"
+      ],
+      "@id": "https://pyqscore.in/#organization",
+      "name": "PYQScore",
+      "url": "https://pyqscore.in/",
+      "logo": "https://pyqscore.in/asset/favicon.png",
+      "email": "pyqscoreapp@gmail.com",
+      "description": "Bilingual Assamese and English mock test and Previous Year Question (PYQ) preparation platform for ADRE 3.0, Assam Police, and APSC exams.",
+      "parentOrganization": {
+        "@type": "EducationalOrganization",
+        "name": "Scholar Academy of Learning",
+        "url": "https://salcoaching.in/"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.pyqscore.app",
+        "https://www.youtube.com/@PYQScore",
+        "https://www.instagram.com/pyqscore.app?knvt=bzQzdDJkajg4NmZr",
+        "https://www.facebook.com/share/1EC8AvtAfi/"
+      ]
+    },
+    {
+      "@type": [
+        "SoftwareApplication",
+        "MobileApplication"
+      ],
+      "@id": "https://pyqscore.in/#app",
+      "name": "PYQScore",
+      "operatingSystem": "Android",
+      "applicationCategory": "EducationalApplication",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.pyqscore.app",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.pyqscore.app",
+      "inLanguage": [
+        "en-IN",
+        "as-IN"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "publisher": {
+        "@id": "https://pyqscore.in/#organization"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://pyqscore.in/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is PYQScore available in both Assamese and English?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PYQScore provides bilingual mock tests, previous year questions, and step-by-step explanations in both Assamese and English with an instant language toggle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does PYQScore follow the official SLRC ADRE -0.25 negative marking pattern?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ADRE Grade 3 and Grade 4 mock tests on PYQScore award +1.00 mark for each correct answer, deduct -0.25 marks for each incorrect answer, and apply 0 penalty for unattempted questions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does the PYQScore Pro Pass cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PYQScore includes a free demo and Guest Mode. Paid Pro Passes are billed via Google Play In-App Billing at Rs. 129 for 30 days and Rs. 249 for 90 days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I attempt mock tests offline on the PYQScore Android app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Downloaded chapter drills and practice sets work offline using local device storage and sync automatically when internet connectivity returns."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 
   <!-- Favicon using app logo -->
@@ -661,14 +659,14 @@
 
               <!-- Primary Google Play Button (Clean image as button, no background box) -->
               <a href="https://play.google.com/store/apps/details?id=com.pyqscore.app" target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer" data-cta="home-hero-download-app"
                 class="flex-1 sm:flex-initial inline-flex items-center justify-center bg-transparent p-0 border-0 focus:outline-none transition-transform hover:scale-105 active:scale-95">
                 <img src="./asset/google-play-badge-logo-svgrepo-com.svg" alt="Get it on Google Play"
                   class="h-11 sm:h-14 w-auto">
               </a>
 
               <!-- Secondary Free Web Mock Test CTA -->
-              <a href="./adre-grade-3-mock-tests/"
+              <a href="./adre-grade-3-mock-tests/" data-cta="home-hero-start-mock"
                 class="flex-1 sm:flex-initial px-2 sm:px-6 h-11 sm:h-14 rounded-xl bg-white hover:bg-beige-50 border border-beige-border hover:border-brand-red text-brand-dark font-bold flex items-center justify-center gap-1.5 sm:gap-2 shadow-warm-sm transition-all text-center text-[11px] sm:text-sm leading-tight">
                 <span class="text-brand-red text-xs sm:text-sm shrink-0">▶</span>
                 <span class="truncate sm:overflow-visible">Give Mock Test on Web</span>
@@ -710,6 +708,18 @@
             Attempt full-length SLRC Grade III &amp; Grade IV mock papers in Assamese &amp; English with <strong
               class="text-brand-red font-bold">-0.25 penalty</strong>, live countdown timer &amp; instant explanations.
           </p>
+        </div>
+
+        <!-- Featured Weekly Mock Test Banner CTA -->
+        <div class="max-w-4xl mx-auto p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-brand-redLight via-beige-50 to-white border border-brand-red/30 shadow-warm-sm flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div class="space-y-1 text-center sm:text-left">
+            <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-brand-red">NEW EVERY SUNDAY • ALL-ASSAM RANK</span>
+            <h3 class="text-sm sm:text-base font-extrabold text-brand-dark">Train Under Real Exam Pressure with the ADRE 3.0 Weekly Mock Test</h3>
+            <p class="text-xs text-brand-slate">Compare Grade III (150 MCQs) &amp; Grade IV (135 MCQs) standards, -0.25 marking &amp; Assamese/English speed diagnostics.</p>
+          </div>
+          <a href="./adre-3-weekly-mock-test/" data-cta="home-featured-weekly-mock" class="shrink-0 px-5 py-3 rounded-xl bg-brand-red hover:bg-brand-redHover text-white font-extrabold text-xs shadow-brand-glow transition-all whitespace-nowrap">
+            Explore Weekly Mock →
+          </a>
         </div>
 
         <!-- Marquee Strip with Blurred Left & Right Ends -->
