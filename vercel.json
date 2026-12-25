@@ -344,6 +344,26 @@
       "source": "/blogs/best-adre-pyq-mock-test-app/",
       "destination": "/blog/best-adre-pyq-mock-test-app/",
       "permanent": true
+    },
+    {
+      "source": "/blogs/adre-mock-test-assamese",
+      "destination": "/blog/adre-mock-test-assamese/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/adre-mock-test-assamese/",
+      "destination": "/blog/adre-mock-test-assamese/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-adre-mock-test-assamese.html",
+      "destination": "/blog/adre-mock-test-assamese/",
+      "permanent": true
+    },
+    {
+      "source": "/adre-mock-test-assamese.html",
+      "destination": "/blog/adre-mock-test-assamese/",
+      "permanent": true
     }
   ],
   "headers": [

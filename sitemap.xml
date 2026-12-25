@@ -187,6 +187,18 @@
     </image:image>
   </url>
 
+  <!-- Blog: ADRE Mock Test Assamese 2027 -->
+  <url>
+    <loc>https://pyqscore.in/blog/adre-mock-test-assamese/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.86</priority>
+    <image:image>
+      <image:loc>https://pyqscore.in/asset/adre-3-mock-test-2026-banner.jpg</image:loc>
+      <image:title>ADRE Mock Test Assamese 2027 Free Grade 3 and 4 Practice Guide</image:title>
+    </image:image>
+  </url>
+
   <!-- Blog: ADRE 3.0 Preparation PYQ Free Mock Test App Assamese -->
   <url>
     <loc>https://pyqscore.in/blog/adre-3-preparation-pyq-free-mock-test-app-assamese/</loc>
