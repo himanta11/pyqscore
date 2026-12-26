@@ -63,6 +63,48 @@
     </image:image>
   </url>
 
+  <!-- ADRE 3.0 Grade III Exam Info Hub -->
+  <url>
+    <loc>https://pyqscore.in/exams/adre-grade-3/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- ADRE 3.0 Grade IV Exam Info Hub -->
+  <url>
+    <loc>https://pyqscore.in/exams/adre-grade-4/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Assam Police Exam Info Hubs -->
+  <url>
+    <loc>https://pyqscore.in/exams/assam-police/constable/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://pyqscore.in/exams/assam-police/si/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://pyqscore.in/exams/assam-police/driver-constable/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+  <url>
+    <loc>https://pyqscore.in/exams/assam-police/commando-battalion/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.88</priority>
+  </url>
+
   <!-- ADRE 3.0 Grade III Mock Tests Individual Hub -->
   <url>
     <loc>https://pyqscore.in/adre-grade-3-mock-tests/</loc>
@@ -110,7 +152,7 @@
   <!-- Assam Police Mock Test Hub -->
   <url>
     <loc>https://pyqscore.in/assam-police-mock-test/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -244,6 +286,18 @@
     <image:image>
       <image:loc>https://pyqscore.in/asset/top-100-repeated-assam-gk-banner.jpg</image:loc>
       <image:title>Top 100 Repeated Assam GK Questions Guide</image:title>
+    </image:image>
+  </url>
+
+  <!-- Blog: Assam Police Forest Guard GK Questions 100 MCQs -->
+  <url>
+    <loc>https://pyqscore.in/blog/assam-police-forest-guard-gk-questions/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://pyqscore.in/asset/assam-police-constable-exam-banner.jpg</image:loc>
+      <image:title>Assam Police Forest Guard GK Questions 100 MCQs with Answers</image:title>
     </image:image>
   </url>
 

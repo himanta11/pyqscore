@@ -364,6 +364,26 @@
       "source": "/adre-mock-test-assamese.html",
       "destination": "/blog/adre-mock-test-assamese/",
       "permanent": true
+    },
+    {
+      "source": "/blogs/assam-police-forest-guard-gk-questions",
+      "destination": "/blog/assam-police-forest-guard-gk-questions/",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/assam-police-forest-guard-gk-questions/",
+      "destination": "/blog/assam-police-forest-guard-gk-questions/",
+      "permanent": true
+    },
+    {
+      "source": "/blog-assam-police-forest-guard-gk-questions.html",
+      "destination": "/blog/assam-police-forest-guard-gk-questions/",
+      "permanent": true
+    },
+    {
+      "source": "/assam-police-forest-guard-gk-questions.html",
+      "destination": "/blog/assam-police-forest-guard-gk-questions/",
+      "permanent": true
     }
   ],
   "headers": [
